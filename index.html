@@ -51,6 +51,23 @@
   </div>
 
   <main id="main">
+    <!-- Hero -->
+    <section data-hero class="px-2 pt-[72px] lg:px-3">
+      <div class="hero-frame relative isolate flex min-h-[calc(100svh-80px)] overflow-hidden rounded-[24px]">
+        <img class="absolute inset-0 -z-10 h-full w-full object-cover" src="https://images.unsplash.com/photo-1761489179799-c8ecad6ec719?auto=format&fit=crop&w=2200&q=80" alt="Ряди виноградної лози в сонячний вечір" fetchpriority="high" />
+        <div class="absolute inset-0 -z-10 bg-gradient-to-t from-olive/90 via-olive/20 to-olive/10"></div>
+        <div class="mt-auto grid w-full gap-8 p-5 md:p-8 lg:grid-cols-[1fr_auto] lg:items-end">
+          <h1 data-split="load" data-split-delay=".7" class="display text-[clamp(3.6rem,15vw,11.5rem)]">Вино.<br />Земля.<br />Терпіння.</h1>
+          <a href="#collection" class="hero-fade flex max-w-xs items-center gap-4 self-end rounded-2xl bg-olive/70 p-3 pr-6 backdrop-blur transition-colors hover:bg-olive">
+            <span class="grid h-20 w-12 place-items-center" id="hero-bottle" aria-hidden="true">
+              <svg viewBox="0 0 120 400" class="h-full"><path d="M50 8h20v6h-1.5v96c0 26 33.5 38 33.5 74v192c0 9-7 16-16 16H34c-9 0-16-7-16-16V184c0-36 33.5-48 33.5-74V14H50z" fill="#3b0d16"/><rect x="25" y="228" width="70" height="104" rx="3" fill="#f3f2ec"/><path d="M50 8h20v6h-1.5v60H51.5V14H50z" fill="#6d1f2b"/></svg>
+            </span>
+            <span><span class="block text-xs text-chalk/60">Вино сезону</span><span class="display block text-2xl">Сапераві 2021</span><span class="mt-1 block text-sm text-gold">620 ₴</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
   </main>
 </body>
 </html>
