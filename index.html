@@ -12,6 +12,43 @@
   <script type="module" src="/src/main.js"></script>
 </head>
 <body>
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded focus:bg-chalk focus:px-4 focus:py-2 focus:text-olive">Перейти до змісту</a>
+
+  <header data-header class="fixed inset-x-0 top-0 z-50">
+    <div class="mx-auto flex max-w-[1500px] items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
+      <a href="./" class="display relative z-10 text-2xl not-italic">Кам'яна Лоза</a>
+      <nav class="hidden lg:block" aria-label="Головне меню">
+        <ul class="flex items-center gap-8 text-sm text-chalk/80">
+          <li><a class="hover:text-chalk" href="#story">Історія</a></li>
+          <li><a class="hover:text-chalk" href="#year">Рік на винограднику</a></li>
+          <li><a class="hover:text-chalk" href="#collection">Вина</a></li>
+          <li><a class="hover:text-chalk" href="#tastings">Дегустації</a></li>
+          <li><a class="hover:text-chalk" href="shop.html">Винотека</a></li>
+        </ul>
+      </nav>
+      <div class="relative z-10 flex items-center gap-2">
+        <button type="button" data-cart-open class="relative grid size-11 place-items-center rounded-full border border-chalk/25" aria-label="Відкрити кошик">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 5h12l-1 10H4L3 5zM6 5a3 3 0 016 0"/></svg>
+          <span data-cart-count hidden class="absolute -right-1 -top-1 grid size-5 place-items-center rounded-full bg-gold text-[11px] font-semibold text-olive">0</span>
+        </button>
+        <a href="#booking" class="hidden rounded-full bg-gold px-5 py-2.5 text-sm font-medium text-olive sm:inline-block" data-magnetic>Забронювати візит</a>
+        <button type="button" data-menu-btn aria-expanded="false" aria-controls="menu" aria-label="Відкрити меню" class="grid size-11 place-items-center rounded-full border border-chalk/25 lg:hidden">
+          <span class="grid gap-1.5"><span class="bar block h-px w-5 bg-current"></span><span class="bar block h-px w-5 bg-current"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="menu" data-menu class="fixed inset-0 z-40 flex flex-col bg-moss px-5 pb-8 pt-24 lg:hidden">
+    <ul class="display space-y-1 text-[13vw] leading-[1.1]">
+      <li class="overflow-hidden"><a href="#story" class="block" data-menu-item>Історія</a></li>
+      <li class="overflow-hidden"><a href="#collection" class="block" data-menu-item>Вина</a></li>
+      <li class="overflow-hidden"><a href="#tastings" class="block" data-menu-item>Дегустації</a></li>
+      <li class="overflow-hidden"><a href="shop.html" class="block" data-menu-item>Винотека</a></li>
+      <li class="overflow-hidden"><a href="#visit" class="block" data-menu-item>Як доїхати</a></li>
+    </ul>
+    <p class="mt-auto text-chalk/60">Винотека щодня 11:00–19:00<br /><a href="tel:+380487001122" class="text-chalk">+380 48 700 11 22</a></p>
+  </div>
 
   <main id="main">
   </main>
