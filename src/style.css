@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-olive: #1d2519;
+  --color-moss: #2a3524;
+  --color-gold: #c9a86b;
+  --color-stone: #d8d6cb;
+  --color-wine: #6d1f2b;
+  --color-chalk: #f3f2ec;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Golos Text", system-ui, sans-serif;
+}
