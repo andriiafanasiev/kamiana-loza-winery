@@ -189,5 +189,29 @@
       </div>
     </section>
   </main>
+
+  <footer class="mx-auto max-w-[1500px] px-5 pb-24 pt-16 md:pb-10 lg:px-8">
+    <p class="display text-[17vw] leading-[0.85] text-chalk/90 lg:text-[12rem]">Кам'яна Лоза</p>
+    <div class="mt-10 flex flex-col justify-between gap-3 border-t border-chalk/15 pt-6 text-sm text-chalk/55 sm:flex-row">
+      <p>© <span data-year></span> Кам'яна Лоза. Демо-сайт, бренд вигаданий.</p>
+      <p>Продаж алкоголю лише особам від 18 років. Фото: Unsplash</p>
+    </div>
+  </footer>
+
+  <aside id="wine-sheet" class="sheet fixed inset-x-0 bottom-0 z-[60] max-h-[88svh] overflow-y-auto rounded-t-[24px] bg-moss p-5 pb-8 md:inset-y-0 md:left-auto md:right-0 md:max-h-none md:w-[460px] md:rounded-none md:p-8" aria-label="Про вино" data-lenis-prevent>
+    <div class="mb-6 flex justify-between">
+      <span class="mx-auto h-1 w-10 rounded-full bg-chalk/25 md:hidden" aria-hidden="true"></span>
+      <button type="button" data-sheet-close class="ml-auto grid size-11 place-items-center rounded-full border border-chalk/25" aria-label="Закрити">
+        <svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg>
+      </button>
+    </div>
+    <div data-sheet-body></div>
+  </aside>
+  <div class="drawer-backdrop fixed inset-0 z-[55] bg-black/50" data-sheet-close aria-hidden="true"></div>
+
+  <a href="#booking" data-sticky-cta="#booking" class="fixed inset-x-3 bottom-3 z-30 flex items-center justify-between rounded-full bg-gold py-2 pl-6 pr-2 font-medium text-olive shadow-[0_20px_40px_-10px_rgb(0_0_0/.5)] md:hidden">
+    Забронювати дегустацію
+    <span class="grid size-11 place-items-center rounded-full bg-olive text-gold"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3l6 6-6 6"/></svg></span>
+  </a>
 </body>
 </html>
