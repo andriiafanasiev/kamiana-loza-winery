@@ -1,46 +1,41 @@
-# Kamiana Loza · winery website
+# Kamiana Loza
 
-Two-page website for a fictional family winery near the Dniester estuary. Built mobile first as a portfolio piece for small-business sites.
+One-page website concept for a family winery with a tasting room near Prymorske, Odesa region. Ukrainian copy, built mobile first.
 
 **Live:** https://andriiafanasiev.github.io/kamiana-loza-winery/
 
-## Pages
+## How it is built
 
-- **Home** (`index.html`): story, a year on the vineyard, wine collection, cellar, tastings and visit booking
-- **Shop** (`shop.html`): wine catalogue with filters, sorting and a cart
+The page follows the [taste-skill](https://github.com/leonxlnx/taste-skill) design system (MIT): every section is exactly one or two screens tall, every block sits on one 12-column grid with equal edges, and motion is limited to three layers:
 
-## Highlights
+1. the hero enters once on load,
+2. one scroll moment: photo-chapters (the year in the vineyard, one photograph uncovering the next as you scroll),
+3. hover and press feedback on every link, button and linked photo.
 
-- Every bottle is drawn in SVG from data: glass colour, capsule, label and wine tone
-- Wine detail sheet with tasting notes, serving temperature, ageing and food pairing (bottom sheet on phones, side panel on desktop)
-- Cart shared between pages (localStorage), quantity controls, free delivery progress bar and a checkout form with age confirmation
-- Pinned horizontal "year on the vineyard" timeline on desktop, swipe on phones
-- Tasting booking with a guest stepper and live total
-- Smooth scrolling (Lenis), heading reveals and scroll-scrubbed text (GSAP + SplitText), `prefers-reduced-motion` respected
+Nothing fades in on scroll, there is no smooth-scroll library and no parallax. With reduced motion the page is static.
+
+Sections: a visit block, the wine list with prices and a detail strip, three tastings, a booking form in the closing screen.
 
 ## Stack
 
-Vite (multi-page), Tailwind CSS v4, GSAP, Lenis, vanilla JS modules. Fonts: Cormorant Garamond and Golos Text. Photos: Unsplash.
+Plain HTML and CSS with the kit's own scripts, no build step. The files in `assets/` are the taste-skill kit, copied unchanged; `page.css` holds the few rules specific to this page. Type: Source Serif 4 and Libre Franklin from Google Fonts. Photos: Unsplash.
 
 ```
-src/
-  data.js     wines and tastings
-  bottle.js   SVG bottle renderer
-  cart.js     cart store and drawer
-  main.js     home page
-  shop.js     shop page
-  lib/        shared motion and UI helpers
+index.html     the page
+page.css       page-specific rules
+assets/        taste-skill kit (system, motion, layout, moments)
+favicon.svg
 ```
 
 ## Run locally
 
 ```bash
-npm install
-npm run dev
+python3 -m http.server 8000
+# open http://localhost:8000
 ```
 
-`npm run build` outputs a static site to `dist/`. Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
+Deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
 ## Notes
 
-The brand, wines and prices are made up. Orders and bookings are not sent anywhere. Content is in Ukrainian.
+This is a concept: prices and opening hours are placeholders marked with `data-assumed` in the markup, the booking form sends to a `.example` address, and the photographs stand in for the client's own.
