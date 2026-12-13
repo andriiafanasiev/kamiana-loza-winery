@@ -1,256 +1,214 @@
 <!doctype html>
-<html lang="uk" data-type="place" data-radius="soft" data-buttons="block" data-motion>
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Кам’яна Лоза: виноробня з дегустаціями в Приморському</title>
-<meta name="description" content="Вина з власних виноградників у Білгород-Дністровському районі. Дегустації в погребі, прогулянки виноградником і винотека щодня.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Кам’яна Лоза: виноробня з дегустаціями в Приморському">
-<meta property="og:description" content="Вина з власних виноградників, дегустації в погребі і винотека щодня.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1763867641196-f37595a9c380?auto=format&fit=crop&w=1200&h=630&q=80">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#f4efe5">
-<meta name="site-kind" content="other">
-<meta name="page-type" content="place">
-<meta name="page-kind" content="place">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..600&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="assets/system.css">
-<link rel="stylesheet" href="assets/ui/cards.css">
-<link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="assets/layout/layout.css">
-<link rel="stylesheet" href="assets/icons/icon.css">
-<style>
-:root {
-  --p-bg: #f4efe5; --p-surface: #e7dfcf; --p-ink: #29251e; --p-muted: #675e51;
-  --p-accent: #8c6418; --p-accent-ink: #ffffff; --p-action: #8c6418; --p-action-ink: #ffffff;
-  --p-inv-bg: #29251e; --p-inv-surface: #35312a; --p-inv-ink: #f4efe5; --p-inv-muted: #a09b92;
-  --p-inv-accent: #f4efe5; --p-inv-accent-ink: #29251e; --p-inv-action: #f4efe5; --p-inv-action-ink: #29251e;
-  --font-display: "Source Serif 4", Georgia, serif;
-  --font-text: "Libre Franklin", system-ui, sans-serif;
-  --display-weight: 400;
-  --display-tracking: -0.02em;
-}
-</style>
-<link rel="stylesheet" href="page.css">
-<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<script src="assets/backgrounds/backgrounds.js"></script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
-</head>
-<!-- type: place (winery with a tasting room), full page, 12 photographs
-     deal: hero place, nav-split, footer-columns, rhythm space, buttons block, mark leaf,
-           offer strip, place wall (replaced by the dealt moment photo-chapters, which tells the year in the vineyard),
-           type moment name (not used: the booking form takes the close), rooms not used
-     palette limewash-ochre: a limewashed wall and the ochre of an oak barrel's hoops
-     type source-serif (dealt first, Cyrillic)
-     moment: photo-chapters in #year -->
-<body>
-<header class="nav nav--split">
-  <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">До змісту</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="leaf" aria-hidden="true"></span>Кам’яна Лоза</a>
-    <nav class="nav__links" aria-label="Головне">
-      <div class="nav__item"><a class="nav__link" href="#wines">Вина</a></div>
-      <div class="nav__item">
-        <a class="nav__link" href="#book">Дегустації <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <div class="nav__menu">
-          <div class="wrap grid">
-            <a class="menu-card span-4" href="#book">
-              <div class="panel"><img class="frame__img" src="https://images.unsplash.com/photo-1598306442928-4d90f32c6866?auto=format&fit=crop&w=700&h=394&q=80" alt="Чотири келихи вина, сир і хліб на столі" loading="lazy"></div>
-              <span class="t-card">Знайомство</span><span class="t-small muted"><span data-assumed>640 ₴</span> з людини</span>
-            </a>
-            <a class="menu-card span-4" href="#book">
-              <div class="panel"><img class="frame__img" src="https://images.unsplash.com/photo-1783443799503-e1587f423bd0?auto=format&fit=crop&w=700&h=394&q=80" alt="Дубові бочки під цегляними арками погреба" loading="lazy"></div>
-              <span class="t-card">Погріб</span><span class="t-small muted"><span data-assumed>1 080 ₴</span> з людини</span>
-            </a>
-            <a class="menu-card span-4" href="#book">
-              <div class="panel"><img class="frame__img" src="https://images.unsplash.com/photo-1558670460-cad0c19b1840?auto=format&fit=crop&w=700&h=394&q=80" alt="Біле вино наливають у келихи на дегустації" loading="lazy"></div>
-              <span class="t-card">Вечеря серед лози</span><span class="t-small muted"><span data-assumed>2 380 ₴</span> з людини</span>
-            </a>
-          </div>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Kamiana Loza · Family winery on the Black Sea coast</title>
+    <meta name="description" content="Family winery near Prymorske, Odesa region. Seven wines from our own vines, tastings in the barrel cellar and dinners among the rows." />
+    <meta name="theme-color" content="#14100e" />
+    <meta property="og:title" content="Kamiana Loza · Family winery" />
+    <meta property="og:description" content="Wine from the limestone slopes above the Black Sea. Tastings daily." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1763867641196-f37595a9c380?auto=format&fit=crop&w=1200&h=630&q=80" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <script>document.documentElement.classList.add('js')</script>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body class="bg-stone font-sans text-ink antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-gold focus:px-4 focus:py-2 focus:text-cellar" data-t="skip">Skip to content</a>
+
+    <header data-header class="fixed inset-x-0 top-0 z-50 text-stone">
+      <div class="mx-auto grid h-20 max-w-[1440px] grid-cols-[1fr_auto_1fr] items-center gap-4 px-5 lg:h-24 lg:px-10">
+        <nav class="hidden items-center gap-8 text-[15px] lg:flex" aria-label="Main">
+          <a class="nav-link" href="#wines" data-t="nav.wines">Wines</a>
+          <a class="nav-link" href="#year" data-t="nav.year">Vineyard</a>
+          <a class="nav-link" href="#tastings" data-t="nav.tastings">Tastings</a>
+          <a class="nav-link" href="#visit" data-t="nav.visit">Visit</a>
+        </nav>
+        <span class="lg:hidden"></span>
+        <a href="#top" class="flex flex-col items-center gap-1" aria-label="Kamiana Loza, home">
+          <svg class="size-10 text-gold" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2.5 34.5 10.5v19L20 37.5 5.5 29.5v-19Z" fill="none" stroke="currentColor" stroke-width="1.2" /><path d="M20 30c-7.5-3.4-9.6-10.6-6-17.6 3.6 1.6 5.6 4.4 6 8 .4-3.6 2.4-6.4 6-8 3.6 7 1.5 14.2-6 17.6Z" fill="currentColor" /><path d="M20 30v4" stroke="currentColor" stroke-width="1.2" /></svg>
+          <span class="font-display text-[1.05rem] italic leading-none tracking-wide">Kamiana Loza</span>
+        </a>
+        <div class="flex items-center justify-end gap-3">
+          <div class="lang hidden sm:flex" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">UA</button></div>
+          <button type="button" data-cart-open class="relative grid size-11 place-items-center rounded-full border border-current/30" aria-label="Your order" data-t-attr="aria-label:cart">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.4 12H6.4Z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg>
+            <span data-cart-count hidden class="absolute -right-1 -top-1 grid size-5 place-items-center rounded-full bg-gold text-[11px] font-semibold text-cellar">0</span>
+          </button>
+          <a href="#book" class="btn btn-gold hidden lg:inline-flex" data-magnetic data-t="cta.book">Book a tasting</a>
+          <button type="button" data-menu-btn aria-expanded="false" aria-controls="menu" aria-label="Open menu" class="grid size-11 place-items-center rounded-full border border-current/30 lg:hidden">
+            <span class="grid gap-[5px]"><span class="bar block h-px w-5 bg-current"></span><span class="bar block h-px w-5 bg-current"></span></span>
+          </button>
         </div>
       </div>
-      <div class="nav__item"><a class="nav__link" href="#year">Виноградник</a></div>
-      <div class="nav__item"><a class="nav__link" href="#visit">Візит</a></div>
-    </nav>
-    <div class="nav__actions">
-      <a class="btn btn--primary" href="#book">Забронювати дегустацію</a>
-    </div>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
-      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-    </button>
-  </div>
-</header>
+    </header>
 
-<main id="top">
-  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
-    <img class="hero__bg" data-phone-fill src="https://images.unsplash.com/photo-1763867641196-f37595a9c380?auto=format&fit=crop&w=2000&q=80" srcset="https://images.unsplash.com/photo-1763867641196-f37595a9c380?auto=format&fit=crop&w=800&h=1000&q=80 800w, https://images.unsplash.com/photo-1763867641196-f37595a9c380?auto=format&fit=crop&w=1400&q=80 1400w, https://images.unsplash.com/photo-1763867641196-f37595a9c380?auto=format&fit=crop&w=2000&q=80 2000w" sizes="100vw" alt="Будівля виноробні з терасою на краю газону, за нею виноградник" style="--ly-pos: 50% 60%" fetchpriority="high" data-source="library" data-subject="the winery building">
-    <div class="wrap"><div class="hero-text">
-      <div class="hero__text">
-        <h1 id="hero-h">Виноробня з дегустаціями в Приморському</h1>
-        <p class="hero__lead">Вина з власної лози і дегустації в погребі. Винотека щодня 11:00–19:00.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="#book">Забронювати дегустацію<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+    <div id="menu" data-menu class="fixed inset-0 z-40 flex flex-col justify-between bg-cellar px-5 pb-10 pt-32 text-stone lg:hidden">
+      <nav class="grid gap-2 font-display text-[2.9rem] italic leading-[1.1]" aria-label="Mobile">
+        <span class="overflow-hidden"><a data-menu-item class="block" href="#wines" data-t="nav.wines">Wines</a></span>
+        <span class="overflow-hidden"><a data-menu-item class="block" href="#year" data-t="nav.year">Vineyard</a></span>
+        <span class="overflow-hidden"><a data-menu-item class="block" href="#tastings" data-t="nav.tastings">Tastings</a></span>
+        <span class="overflow-hidden"><a data-menu-item class="block" href="#visit" data-t="nav.visit">Visit</a></span>
+      </nav>
+      <div class="grid gap-5">
+        <a href="#book" class="btn btn-gold justify-center" data-t="cta.book">Book a tasting</a>
+        <div class="flex items-center justify-between text-sm text-stone/60"><span data-t="hours.short">Tasting room daily 11:00–19:00</span><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">UA</button></div></div>
       </div>
-    </div></div>
-  </section>
+    </div>
 
-  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="visit-h">Візит</h2></div>
-      <div class="grid grid--top">
-        <div class="visit visit--card span-6">
-          <div class="visit__cols">
-            <div class="visit__col stack-4">
-              <address class="visit__address"><a href="https://www.openstreetmap.org/search?query=%D0%92%D0%B8%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D0%BD%D0%B0%20%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%20%D0%9F%D1%80%D0%B8%D0%BC%D0%BE%D1%80%D1%81%D1%8C%D0%BA%D0%B5">Виноградна вулиця<br>Приморське, Одещина</a></address>
-              <p><a class="link" href="https://www.openstreetmap.org/search?query=%D0%92%D0%B8%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D0%BD%D0%B0%20%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%20%D0%9F%D1%80%D0%B8%D0%BC%D0%BE%D1%80%D1%81%D1%8C%D0%BA%D0%B5">Прокласти маршрут</a></p>
-            </div>
-            <div class="visit__col">
-              <dl class="hours" data-tz="Europe/Kyiv" data-assumed><dt data-days="mon-sun">Винотека, щодня</dt><dd>11:00–19:00</dd><dt data-days="sat">Вечері, субота</dt><dd>19:00–22:00</dd></dl>
+    <main id="main">
+      <!-- Hero -->
+      <section id="top" data-hero class="relative flex min-h-[100svh] flex-col justify-end overflow-hidden bg-cellar text-stone">
+        <div class="absolute inset-0"><img src="https://images.unsplash.com/photo-1763867641196-f37595a9c380?auto=format&fit=crop&w=2200&q=80" alt="The winery building at the edge of a lawn, with the vineyard behind it" data-t-attr="alt:hero.alt" class="hero-bg size-full object-cover" fetchpriority="high" /></div>
+        <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(20,16,14,.55)_0%,rgba(20,16,14,.15)_35%,rgba(20,16,14,.85)_100%)]"></div>
+        <div class="relative mx-auto w-full max-w-[1440px] px-5 pb-12 pt-40 lg:px-10 lg:pb-16">
+          <p class="hero-in text-center text-sm tracking-[0.2em] text-gold" data-t="hero.kicker">FAMILY WINERY · PRYMORSKE, ODESA REGION</p>
+          <h1 data-split="load" class="mx-auto mt-6 max-w-5xl text-center font-display text-[clamp(2.9rem,7.6vw,7.4rem)] leading-[0.98] tracking-[-0.015em]" data-t="hero.title">Wine from the limestone slopes above the Black Sea</h1>
+          <div class="hero-in mt-10 flex flex-wrap justify-center gap-3">
+            <a href="#book" class="btn btn-gold" data-magnetic data-t="cta.book">Book a tasting</a>
+            <a href="#wines" class="btn btn-glass" data-t="cta.wines">Explore the wines</a>
+          </div>
+          <dl class="hero-in mt-16 grid grid-cols-3 gap-4 border-t border-stone/20 pt-6 text-center text-sm md:mx-auto md:max-w-3xl">
+            <div><dd class="font-display text-[clamp(1.8rem,3.4vw,2.8rem)] leading-none" data-count="12">12</dd><dt class="mt-2 text-stone/60" data-t="hero.s1">hectares of vines</dt></div>
+            <div><dd class="font-display text-[clamp(1.8rem,3.4vw,2.8rem)] leading-none" data-count="7">7</dd><dt class="mt-2 text-stone/60" data-t="hero.s2">wines in the range</dt></div>
+            <div><dd class="font-display text-[clamp(1.8rem,3.4vw,2.8rem)] leading-none">4 km</dd><dt class="mt-2 text-stone/60" data-t="hero.s3">to the sea</dt></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Story -->
+      <section class="py-24 md:py-36" aria-labelledby="story-title">
+        <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-14 px-5 lg:grid-cols-12 lg:gap-8 lg:px-10">
+          <div class="relative order-2 lg:order-1 lg:col-span-5">
+            <div class="grid grid-cols-5 gap-4">
+              <div class="col-span-3 overflow-hidden rounded-t-full" data-reveal><img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=700&h=1000&q=80" alt="Dark grape bunches hanging on the vine" data-t-attr="alt:story.alt1" class="aspect-[7/10] w-full object-cover" loading="lazy" /></div>
+              <div class="col-span-2 mt-24 overflow-hidden rounded-[18px]" data-parallax="10"><img src="https://images.unsplash.com/photo-1726430957912-2e24baecb856?auto=format&fit=crop&w=500&h=700&q=80" alt="A bucket of white grapes tipped into a crate at harvest" data-t-attr="alt:story.alt2" class="aspect-[5/7] w-full object-cover" loading="lazy" /></div>
             </div>
           </div>
-          <ul class="visit__rows">
-            <li><span>Дегустації</span><span>Щодня о 12:00, 15:00 і 17:00</span></li>
-            <li><span>Паркування</span><span>Біля винотеки, безкоштовне</span></li>
-          </ul>
+          <div class="order-1 lg:order-2 lg:col-span-6 lg:col-start-7 lg:pt-16">
+            <p class="kicker" id="story-title" data-t="story.kicker">Our story</p>
+            <p data-scrub class="mt-8 font-display text-[clamp(1.8rem,3.3vw,3.1rem)] leading-[1.2]" data-t="story.text">Our grandfather planted the first rows on this slope in 1974. Today two generations of the family pick, press and bottle everything by hand, in small batches, a few kilometres from the sea that cools the vines every night.</p>
+            <div class="mt-12 flex items-center gap-5">
+              <span class="grid size-14 shrink-0 place-items-center rounded-full bg-wine font-display text-xl italic text-stone">KL</span>
+              <p class="text-sm text-ink/60" data-t="story.sign"><b class="block font-semibold text-ink">The Hrytsenko family</b>Winemakers since 1974</p>
+            </div>
+          </div>
         </div>
-        <figure class="pl-photo span-6 start-7">
-          <img src="https://images.unsplash.com/photo-1772364588896-65a396ce7a2d?auto=format&fit=crop&w=1200&h=1200&q=80" srcset="https://images.unsplash.com/photo-1772364588896-65a396ce7a2d?auto=format&fit=crop&w=700&h=700&q=80 700w, https://images.unsplash.com/photo-1772364588896-65a396ce7a2d?auto=format&fit=crop&w=1200&h=1200&q=80 1200w" sizes="(min-width: 1024px) 50vw, 100vw" alt="Молоді лози на газоні перед виноробнею" loading="lazy" data-source="library" data-subject="the vineyard by the house">
-        </figure>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <section class="section" id="wines" aria-labelledby="wines-h">
-    <div class="wrap">
-      <div class="grid grid--top head-row">
-        <h2 class="span-6" id="wines-h">Вина і ціни</h2>
-        <p class="span-6 start-7">Ціна за пляшку 0,75 л у винотеці.<br><a class="link" href="#book">Скуштувати на дегустації<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></p>
-      </div>
-      <div class="grid grid--top">
-        <div class="span-4 menu-group">
-          <p class="t-label">Червоні</p>
-          <ul class="rows">
-            <li><span class="rows__name">Одеський чорний 2022</span><span class="rows__value" data-assumed>480 ₴</span></li>
-            <li><span class="rows__name">Сапераві 2021</span><span class="rows__value" data-assumed>610 ₴</span></li>
-            <li><span class="rows__name">Каберне 2019</span><span class="rows__value" data-assumed>870 ₴</span></li>
-          </ul>
+      <!-- Wines -->
+      <section id="wines" class="wines relative overflow-hidden bg-cellar text-stone" aria-labelledby="wines-title">
+        <div class="mx-auto flex max-w-[1440px] flex-wrap items-end justify-between gap-6 px-5 pt-24 md:pt-32 lg:px-10">
+          <h2 id="wines-title" data-split class="font-display text-[clamp(2.8rem,7vw,6.2rem)] leading-[0.95]" data-t="wines.title">The range</h2>
+          <p class="max-w-sm text-stone/60" data-t="wines.lead">Seven wines, all from our own vines. Order by the bottle, delivered by Nova Poshta across Ukraine, free from 2 000 ₴.</p>
         </div>
-        <div class="span-4 menu-group">
-          <p class="t-label">Білі</p>
-          <ul class="rows">
-            <li><span class="rows__name">Сухолиманський 2023</span><span class="rows__value" data-assumed>390 ₴</span></li>
-            <li><span class="rows__name">Рислінг 2023</span><span class="rows__value" data-assumed>420 ₴</span></li>
-            <li><span class="rows__name">Шардоне 2022</span><span class="rows__value" data-assumed>455 ₴</span></li>
-          </ul>
-        </div>
-        <div class="span-4 menu-group">
-          <p class="t-label">Рожеві й ігристі</p>
-          <ul class="rows">
-            <li><span class="rows__name">Мерло розе 2023</span><span class="rows__value" data-assumed>380 ₴</span></li>
-            <li><span class="rows__name">Брют розе 2022</span><span class="rows__value" data-assumed>560 ₴</span></li>
-            <li><span class="rows__name">Мускат ігристий 2023</span><span class="rows__value" data-assumed>495 ₴</span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="grid strip">
-        <a class="pl-photo m-zoom span-3" style="--pl-r: 1" href="#year" aria-label="Виноградник"><img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=700&h=700&q=80" alt="Грона чорного винограду на лозі" loading="lazy" data-source="library" data-subject="grapes"></a>
-        <a class="pl-photo m-zoom span-3" style="--pl-r: 1" href="#year" aria-label="Збір врожаю"><img src="https://images.unsplash.com/photo-1726430957912-2e24baecb856?auto=format&fit=crop&w=700&h=700&q=80" alt="Відро зібраного білого винограду висипають у ящик" loading="lazy" data-source="library" data-subject="the harvest"></a>
-        <a class="pl-photo m-zoom span-3" style="--pl-r: 1" href="#book" aria-label="Дегустація в погребі"><img src="https://images.unsplash.com/photo-1765850258953-16e2b4cf70db?auto=format&fit=crop&w=700&h=700&q=80" alt="Ряд сталевих ємностей для бродіння" loading="lazy" data-source="library" data-subject="the tank hall"></a>
-        <a class="pl-photo m-zoom span-3" style="--pl-r: 1" href="#book" aria-label="Дегустація з бочки"><img src="https://images.unsplash.com/photo-1532634841-b462c3c62300?auto=format&fit=crop&w=700&h=700&q=80" alt="Дубова бочка зблизька" loading="lazy" data-source="library" data-subject="an oak barrel"></a>
-      </div>
-    </div>
-  </section>
+        <div data-wine-track class="row-track mt-14 gap-5 px-5 pb-24 scroll-px-5 md:pb-32 lg:overflow-visible lg:px-10"></div>
+      </section>
 
-  <section class="section" id="year" data-moment="photo-chapters" aria-labelledby="year-h">
-    <div class="wrap mo-ph">
-      <div class="mo-ph__head"><h2 id="year-h">Рік на виноградниках</h2><p>Лоза на схилі над лиманом. Що відбувається в різні сезони і коли варто приїхати.</p></div>
-      <ol class="mo-ph__list">
-        <li class="mo-ph__ch">
-          <figure class="mo-ph__pic"><img src="https://images.unsplash.com/photo-1761489179799-c8ecad6ec719?auto=format&fit=crop&w=1800&h=1200&q=80" alt="Ряди лози влітку в сонячному світлі" loading="lazy" data-source="library" data-subject="the rows in summer"></figure>
-          <h3>Літо: лоза в силі</h3>
-          <p>Обрізаємо зайве листя руками, щоб грона бачили сонце. Прогулянки рядами щодня до 17:00.</p>
-        </li>
-        <li class="mo-ph__ch">
-          <figure class="mo-ph__pic"><img src="https://images.unsplash.com/photo-1472352327492-9765783b74e1?auto=format&fit=crop&w=1800&h=1200&q=80" alt="Стиглі білі грона на заході сонця" loading="lazy" data-source="library" data-subject="ripe grapes at harvest"></figure>
-          <h3>Вересень: збір</h3>
-          <p>Збираємо вручну зранку, поки прохолодно. Два вихідні можна приєднатися до збору.</p>
-        </li>
-        <li class="mo-ph__ch">
-          <figure class="mo-ph__pic"><img src="https://images.unsplash.com/photo-1767702084631-40aa0aafcb5a?auto=format&fit=crop&w=1800&h=1200&q=80" alt="Обрізана лоза під інеєм узимку" loading="lazy" data-source="library" data-subject="pruned vines in winter"></figure>
-          <h3>Зима: обрізка і погріб</h3>
-          <p>Лоза спить, вино дозріває в бочках. Дегустації в погребі тривають усю зиму.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-</main>
-
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
-  <div class="wrap">
-    <div class="closing__cta" id="book">
-      <div class="grid grid--top">
-        <div class="span-5 stack-5" id="tastings">
-          <h2 id="close-h">Забронювати дегустацію</h2>
-          <p>Бронювання за день до візиту, від 2 людей. Підтвердимо листом протягом дня.</p>
-          <ul class="rows">
-            <li><span class="rows__name">Знайомство<small>1 година, 5 вин, сир і хліб</small></span><span class="rows__value" data-assumed>640 ₴</span></li>
-            <li><span class="rows__name">Погріб<small>2 години, виноградник і 7 вин</small></span><span class="rows__value" data-assumed>1 080 ₴</span></li>
-            <li><span class="rows__name">Вечеря серед лози<small>Суботи, травень – вересень</small></span><span class="rows__value" data-assumed>2 380 ₴</span></li>
-          </ul>
+      <!-- Year -->
+      <section id="year" class="py-24 md:py-36" aria-labelledby="year-title">
+        <div class="mx-auto max-w-[1440px] px-5 lg:px-10">
+          <div class="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p class="kicker" data-t="year.kicker">A year on the slope</p>
+              <h2 id="year-title" data-split class="mt-5 font-display text-[clamp(2.8rem,7vw,6.2rem)] leading-[0.95]" data-t="year.title">When to come</h2>
+            </div>
+            <p class="max-w-sm text-ink/60" data-t="year.lead">Every season looks and tastes different here. The tasting room is open all year.</p>
+          </div>
+          <div data-seasons class="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
         </div>
-        <form class="form span-6 start-7" action="mailto:hello@kamianaloza.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Бронювання отримано. Підтвердимо листом протягом дня." novalidate>
-          <div class="field"><label for="f-kind">Дегустація</label>
-            <input id="f-kind" name="tasting" type="text" autocomplete="off" required aria-describedby="f-kind-err">
-            <p class="field__error" id="f-kind-err" hidden>Напишіть назву дегустації, наприклад «Погріб».</p></div>
-          <div class="field"><label for="f-date">День</label>
-            <input id="f-date" name="date" type="text" autocomplete="off" required aria-describedby="f-date-err">
-            <p class="field__error" id="f-date-err" hidden>Напишіть день, коли хочете приїхати.</p></div>
-          <div class="field"><label for="f-guests">Гостей</label>
-            <input id="f-guests" name="guests" type="text" inputmode="numeric" autocomplete="off" required aria-describedby="f-guests-err">
-            <p class="field__error" id="f-guests-err" hidden>Напишіть кількість гостей цифрою.</p></div>
-          <div class="field"><label for="f-name">Ім’я</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
-            <p class="field__error" id="f-name-err" hidden>Напишіть ім’я для бронювання.</p></div>
-          <div class="field field--full"><label for="f-email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
-            <p class="field__error" id="f-email-err" hidden>Напишіть email з @, наприклад name@gmail.com.</p></div>
-          <div class="btn-row"><button class="btn btn--primary" type="submit">Забронювати дегустацію</button></div>
-          <p class="form__status" role="status" data-form-status></p>
-        </form>
-      </div>
-    </div>
-    <div class="closing__links">
-      <div class="grid">
-        <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="leaf" aria-hidden="true"></span>Кам’яна Лоза</a>
-          <address class="footer__lede">Виноградна вулиця, Приморське</address>
+      </section>
+
+      <!-- Tastings -->
+      <section id="tastings" class="bg-wine py-24 text-stone md:py-36" aria-labelledby="tastings-title">
+        <div class="mx-auto max-w-[1440px] px-5 lg:px-10">
+          <div class="flex flex-wrap items-end justify-between gap-6">
+            <h2 id="tastings-title" data-split class="font-display text-[clamp(2.8rem,7vw,6.2rem)] leading-[0.95]" data-t="tastings.title">Tastings</h2>
+            <p class="max-w-sm text-stone/70" data-t="tastings.lead">Book a day ahead, from two guests. Children are welcome, they get grape juice from the same vines.</p>
+          </div>
+          <div data-tastings class="mt-14 grid grid-cols-1 gap-5 md:grid-cols-3"></div>
         </div>
-        <div class="span-2 footer__col"><h3>Візит</h3><ul><li><a href="#visit">Як доїхати</a></li><li><a href="#book">Дегустації</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Вина</h3><ul><li><a href="#wines">Ціни</a></li><li><a href="#year">Виноградник</a></li></ul></div>
-        <div class="span-4 footer__col"><h3>Винотека</h3><dl class="hours" data-tz="Europe/Kyiv" data-assumed><dt data-days="mon-sun">Щодня</dt><dd>11:00–19:00</dd></dl></div>
+      </section>
+
+      <!-- Booking -->
+      <section id="book" class="py-24 md:py-36" aria-labelledby="book-title">
+        <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-12 px-5 lg:grid-cols-12 lg:gap-8 lg:px-10">
+          <div class="lg:col-span-5">
+            <p class="kicker" data-t="book.kicker">Reservations</p>
+            <h2 id="book-title" data-split class="mt-5 font-display text-[clamp(2.8rem,6vw,5.4rem)] leading-[0.95]" data-t="book.title">Book a tasting</h2>
+            <p class="mt-6 max-w-sm text-ink/60" data-t="book.lead">Tell us the day and how many of you are coming. We reply within a few hours with the time.</p>
+            <div class="mt-10 hidden overflow-hidden rounded-[22px] lg:block" data-reveal><img src="https://images.unsplash.com/photo-1532634841-b462c3c62300?auto=format&fit=crop&w=800&h=560&q=80" alt="An oak barrel in close-up" data-t-attr="alt:book.alt" class="aspect-[10/7] w-full object-cover" loading="lazy" /></div>
+          </div>
+          <div class="lg:col-span-6 lg:col-start-7">
+            <form data-demo-form="book-done" class="grid gap-6 rounded-[28px] bg-paper p-6 md:p-10" novalidate>
+              <fieldset>
+                <legend class="text-sm font-semibold" data-t="book.which">Which tasting?</legend>
+                <div data-tasting-options class="mt-3 grid gap-2"></div>
+              </fieldset>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="grid gap-2 text-sm font-semibold"><span data-t="book.date">Date</span><input class="field" type="date" name="date" required /></label>
+                <label class="grid gap-2 text-sm font-semibold"><span data-t="book.guests">Guests</span><input class="field" type="number" name="guests" min="2" max="20" value="2" required /></label>
+                <label class="grid gap-2 text-sm font-semibold"><span data-t="book.name">Name</span><input class="field" name="name" autocomplete="name" required /></label>
+                <label class="grid gap-2 text-sm font-semibold"><span data-t="book.phone">Phone</span><input class="field" name="phone" type="tel" autocomplete="tel" placeholder="+380" required /></label>
+              </div>
+              <button class="btn btn-wine justify-center" data-t="book.send">Request booking</button>
+            </form>
+            <div id="book-done" hidden tabindex="-1" class="rounded-[28px] bg-paper p-6 md:p-10">
+              <p class="font-display text-4xl" data-t="book.done">Thank you, see you soon</p>
+              <p class="mt-3 text-ink/60" data-t="book.doneText">We will confirm your time by phone within a few hours. This is a demo site, so nothing was sent.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit -->
+      <section id="visit" class="relative overflow-hidden bg-cellar text-stone" aria-labelledby="visit-title">
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+          <div class="relative min-h-[360px] lg:min-h-[640px]"><img src="https://images.unsplash.com/photo-1783443799503-e1587f423bd0?auto=format&fit=crop&w=1400&h=1200&q=80" alt="Oak barrels under the brick arches of the cellar" data-t-attr="alt:visit.alt" class="absolute inset-0 size-full object-cover" loading="lazy" /></div>
+          <div class="px-5 py-20 lg:px-16 lg:py-28">
+            <p class="kicker kicker-dark" data-t="visit.kicker">Visit</p>
+            <h2 id="visit-title" data-split class="mt-5 font-display text-[clamp(2.6rem,5vw,4.6rem)] leading-[0.98]" data-t="visit.title">Vynohradna Street, Prymorske</h2>
+            <p class="mt-6 max-w-md text-stone/60" data-t="visit.lead">An hour and a half from Odesa by car. Free parking by the tasting room, and we can call a taxi back for you.</p>
+            <dl class="mt-10 grid max-w-md gap-4 border-t border-stone/15 pt-6 text-[15px]">
+              <div class="flex justify-between gap-6"><dt class="text-stone/60" data-t="visit.room">Tasting room</dt><dd data-t="visit.roomV">Daily 11:00–19:00</dd></div>
+              <div class="flex justify-between gap-6"><dt class="text-stone/60" data-t="visit.tours">Tastings</dt><dd>12:00 · 15:00 · 17:00</dd></div>
+              <div class="flex justify-between gap-6"><dt class="text-stone/60" data-t="visit.dinners">Dinners</dt><dd data-t="visit.dinnersV">Saturdays, May – Sept</dd></div>
+            </dl>
+            <div class="mt-10 flex flex-wrap gap-3">
+              <a class="btn btn-gold" href="https://www.openstreetmap.org/search?query=Prymorske%20Odesa" target="_blank" rel="noopener" data-t="visit.route">Get directions</a>
+              <a class="btn btn-glass" href="mailto:hello@kamianaloza.example" data-t="visit.write">Write to us</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-cellar text-stone">
+      <div class="mx-auto max-w-[1440px] border-t border-stone/10 px-5 py-16 lg:px-10">
+        <div class="grid grid-cols-1 items-start gap-12 md:grid-cols-12">
+          <div class="md:col-span-5">
+            <svg class="size-14 text-gold" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2.5 34.5 10.5v19L20 37.5 5.5 29.5v-19Z" fill="none" stroke="currentColor" stroke-width="1.2" /><path d="M20 30c-7.5-3.4-9.6-10.6-6-17.6 3.6 1.6 5.6 4.4 6 8 .4-3.6 2.4-6.4 6-8 3.6 7 1.5 14.2-6 17.6Z" fill="currentColor" /><path d="M20 30v4" stroke="currentColor" stroke-width="1.2" /></svg>
+            <p class="mt-6 font-display text-[clamp(2rem,3.6vw,3.2rem)] italic leading-[1.05]" data-t="footer.title">Taste the slope, then take a bottle home.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-8 text-sm md:col-span-6 md:col-start-7 md:grid-cols-3">
+            <div><p class="text-stone/50" data-t="footer.find">Find us</p><p class="mt-3 leading-relaxed" data-t="footer.address">Vynohradna St<br />Prymorske, Odesa region</p></div>
+            <div><p class="text-stone/50" data-t="footer.explore">Explore</p><ul class="mt-3 grid gap-2"><li><a class="link" href="#wines" data-t="nav.wines">Wines</a></li><li><a class="link" href="#tastings" data-t="nav.tastings">Tastings</a></li><li><a class="link" href="#year" data-t="nav.year">Vineyard</a></li></ul></div>
+            <div><p class="text-stone/50" data-t="footer.lang">Language</p><div class="lang mt-3" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="uk">UA</button></div></div>
+          </div>
+        </div>
+        <div class="mt-16 flex flex-col gap-3 border-t border-stone/10 pt-6 text-xs text-stone/50 md:flex-row md:items-center md:justify-between">
+          <p>© <span data-year>2026</span> Kamiana Loza. <span data-t="footer.demo">Demo website. Kamiana Loza is a fictional winery, photos from Unsplash. Drink responsibly, 18+.</span></p>
+          <p><span data-t="footer.by">Design and development:</span> <a class="link text-stone/80" href="https://andriiafanasiev.github.io/portfolio/">Andrii Afanasiev</a></p>
+        </div>
       </div>
-      <div class="footer__legal">
-        <span>&copy; 2026 Кам’яна Лоза</span>
-        <details class="credits"><summary>Фото: Unsplash</summary><p>Усі фотографії взяті з Unsplash за ліцензією Unsplash.</p></details>
-      </div>
+    </footer>
+
+    <div data-sticky-cta="#book" class="fixed inset-x-4 bottom-4 z-40 md:hidden">
+      <a href="#book" class="btn btn-gold w-full justify-center shadow-[0_20px_40px_-12px_rgba(0,0,0,.5)]" data-t="cta.book">Book a tasting</a>
     </div>
-  </div>
-</footer>
-
-<nav class="actionbar" aria-label="Швидкі дії">
-  <a class="btn btn--primary" href="#book">Забронювати дегустацію</a>
-</nav>
-
-<script type="module" src="assets/system.js"></script>
-<script type="module" src="assets/motion/motion.js"></script>
-<script type="module" src="assets/layout/layout.js"></script>
-</body>
+  </body>
 </html>

@@ -1,41 +1,27 @@
 # Kamiana Loza
 
-One-page website concept for a family winery with a tasting room near Prymorske, Odesa region. Ukrainian copy, built mobile first.
+Demo website for a fictional family winery near Prymorske, Odesa region. English by default with a Ukrainian switch.
 
 **Live:** https://andriiafanasiev.github.io/kamiana-loza-winery/
 
-## How it is built
+## Features
 
-The page follows the [taste-skill](https://github.com/leonxlnx/taste-skill) design system (MIT): every section is exactly one or two screens tall, every block sits on one 12-column grid with equal edges, and motion is limited to three layers:
-
-1. the hero enters once on load,
-2. one scroll moment: photo-chapters (the year in the vineyard, one photograph uncovering the next as you scroll),
-3. hover and press feedback on every link, button and linked photo.
-
-Nothing fades in on scroll, there is no smooth-scroll library and no parallax. With reduced motion the page is static.
-
-Sections: a visit block, the wine list with prices and a detail strip, three tastings, a booking form in the closing screen.
+- Full-screen hero with a slow zoom and parallax on the photo
+- Wine range as a pinned horizontal scroll on desktop and a swipe row on phones; every bottle is drawn in SVG with its own glass, capsule and label
+- Order cart in a side drawer (kept in localStorage) with a free-delivery progress bar and checkout form
+- Seasons of the vineyard, three tastings and a booking form
+- EN / UA language switch (`?lang=uk` also works)
 
 ## Stack
 
-Plain HTML and CSS with the kit's own scripts, no build step. The files in `assets/` are the taste-skill kit, copied unchanged; `page.css` holds the few rules specific to this page. Type: Source Serif 4 and Libre Franklin from Google Fonts. Photos: Unsplash.
-
-```
-index.html     the page
-page.css       page-specific rules
-assets/        taste-skill kit (system, motion, layout, moments)
-favicon.svg
-```
-
-## Run locally
+Vite, Tailwind CSS v4, GSAP (ScrollTrigger, SplitText), Lenis. Photos from Unsplash.
 
 ```bash
-python3 -m http.server 8000
-# open http://localhost:8000
+npm install
+npm run dev
+npm run build
 ```
 
 Deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
-## Notes
-
-This is a concept: prices and opening hours are placeholders marked with `data-assumed` in the markup, the booking form sends to a `.example` address, and the photographs stand in for the client's own.
+This is a portfolio demo: the winery, the family and the prices are fictional, and the forms send nothing.
