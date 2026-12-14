@@ -2,7 +2,6 @@ import './style.css';
 import { applyDict, langSwitch, t, lang } from './lib/i18n.js';
 import { uk } from './uk.js';
 import { wines, tastings, seasons, img, uah } from './data.js';
-import { bottle } from './bottle.js';
 import { initCartUI } from './cart.js';
 import { initUI } from './lib/ui.js';
 import { initMotion, gsap, reduced, horizontalScroll } from './lib/motion.js';
@@ -15,8 +14,7 @@ document.querySelector('[data-wine-track]').innerHTML = wines
   .map(
     (w) => `
   <article class="wine-card" style="--tone:${w.tone}">
-    <div class="wine-glow" aria-hidden="true"></div>
-    <div class="relative">${bottle(w, { size: 'bottle' })}</div>
+    <figure class="wine-photo"><img src="${img(w.photo, 680, 840)}" alt="${t(w.name)} ${w.year}" loading="lazy" /></figure>
     <p class="relative mt-6 text-xs tracking-[0.18em] text-gold">${t(w.style).toUpperCase()} · ${w.abv}</p>
     <h3 class="relative mt-2 font-display text-3xl leading-tight">${t(w.name)} <span class="italic text-stone/50">${w.year}</span></h3>
     <p class="relative mt-3 grow text-[15px] leading-relaxed text-stone/65">${t(w.notes)}</p>

@@ -7,7 +7,7 @@ Demo website for a fictional family winery near Prymorske, Odesa region. English
 ## Features
 
 - Full-screen hero with a slow zoom and parallax on the photo
-- Wine range as a pinned horizontal scroll on desktop and a swipe row on phones; every bottle is drawn in SVG with its own glass, capsule and label
+- Wine range as a pinned horizontal scroll on desktop and a swipe row on phones, each wine with its own bottle photo
 - Order cart in a side drawer (kept in localStorage) with a free-delivery progress bar and checkout form
 - Seasons of the vineyard, three tastings and a booking form
 - EN / UA language switch (`?lang=uk` also works)

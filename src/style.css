@@ -44,10 +44,9 @@
 /* Wine cards */
 .wine-card { @apply relative flex w-[78vw] max-w-[340px] flex-col rounded-[26px] bg-cellar2 p-6 transition-colors duration-500 lg:w-[340px]; }
 .wine-card:hover { background: color-mix(in srgb, var(--tone) 30%, #1f1916); }
-.wine-card .bottle { @apply mx-auto h-[300px] w-auto transition-transform duration-700 ease-[cubic-bezier(.2,.7,.1,1)]; filter: drop-shadow(0 30px 30px rgba(0,0,0,.45)); }
-.wine-card:hover .bottle { transform: translateY(-10px) rotate(-3deg); }
-.wine-glow { @apply pointer-events-none absolute inset-x-6 top-10 h-56 rounded-full opacity-40 blur-3xl transition-opacity duration-500; background: var(--tone); }
-.wine-card:hover .wine-glow { @apply opacity-70; }
+.wine-photo { @apply relative m-0 aspect-[4/5] overflow-hidden rounded-[18px] bg-cellar; }
+.wine-photo img { @apply size-full object-cover transition-transform duration-700 ease-[cubic-bezier(.2,.7,.1,1)]; }
+.wine-card:hover .wine-photo img { transform: scale(1.05); }
 
 .season img { @apply transition-transform duration-[1.2s] ease-[cubic-bezier(.2,.7,.1,1)]; }
 .season:hover img { @apply scale-[1.05]; }

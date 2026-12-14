@@ -5,19 +5,19 @@ export const img = (id, w = 1200, h) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}${h ? `&h=${h}` : ''}&q=80`;
 
 export const wines = [
-  { id: 'saperavi-21', name: { en: 'Saperavi', uk: 'Сапераві' }, year: 2021, style: { en: 'Red, dry', uk: 'Червоне сухе' }, abv: '13.5%', price: 620, tone: '#3b0d16', glass: '#17200f', capsule: '#6d1f2b',
+  { id: 'saperavi-21', photo: '1656235123277-9ac111857004', name: { en: 'Saperavi', uk: 'Сапераві' }, year: 2021, style: { en: 'Red, dry', uk: 'Червоне сухе' }, abv: '13.5%', price: 620, tone: '#3b0d16', glass: '#17200f', capsule: '#6d1f2b',
     notes: { en: 'Black cherry, tobacco, cocoa. Dense and long, 14 months in French oak.', uk: 'Чорна вишня, тютюн, какао. Щільне і довге, 14 місяців у французькому дубі.' } },
-  { id: 'odesa-black-22', name: { en: 'Odesa Black', uk: 'Одеський чорний' }, year: 2022, style: { en: 'Red, dry', uk: 'Червоне сухе' }, abv: '13%', price: 480, tone: '#2c0a14', glass: '#17200f', capsule: '#1d2519',
+  { id: 'odesa-black-22', photo: '1553703189-2f8ce8a11bcc', name: { en: 'Odesa Black', uk: 'Одеський чорний' }, year: 2022, style: { en: 'Red, dry', uk: 'Червоне сухе' }, abv: '13%', price: 480, tone: '#2c0a14', glass: '#17200f', capsule: '#1d2519',
     notes: { en: 'A local grape we love most. Blackberry, prune and firm tannins.', uk: 'Місцевий сорт, який ми любимо найбільше. Ожина, чорнослив, щільні таніни.' } },
-  { id: 'cabernet-19', name: { en: 'Cabernet Reserve', uk: 'Каберне Резерв' }, year: 2019, style: { en: 'Red, dry', uk: 'Червоне сухе' }, abv: '14%', price: 890, tone: '#4a1220', glass: '#141b0d', capsule: '#c49a5a',
+  { id: 'cabernet-19', photo: '1592361557476-5c9eea53b04a', name: { en: 'Cabernet Reserve', uk: 'Каберне Резерв' }, year: 2019, style: { en: 'Red, dry', uk: 'Червоне сухе' }, abv: '14%', price: 890, tone: '#4a1220', glass: '#141b0d', capsule: '#c49a5a',
     notes: { en: 'Only in the best years. Cedar, cassis, graphite and a long warm finish.', uk: 'Тільки в найкращі роки. Кедр, касис, графіт і довгий теплий післясмак.' } },
-  { id: 'sukholimansky-23', name: { en: 'Sukholimansky', uk: 'Сухолиманський' }, year: 2023, style: { en: 'White, dry', uk: 'Біле сухе' }, abv: '12%', price: 390, tone: '#d9c77a', glass: '#c9d2a6', capsule: '#323f2b',
+  { id: 'sukholimansky-23', photo: '1592119748016-a61c40a44320', name: { en: 'Sukholimansky', uk: 'Сухолиманський' }, year: 2023, style: { en: 'White, dry', uk: 'Біле сухе' }, abv: '12%', price: 390, tone: '#d9c77a', glass: '#c9d2a6', capsule: '#323f2b',
     notes: { en: 'A grape bred in Odesa. Green apple, linden blossom and a sea-salt edge.', uk: 'Сорт, виведений в Одесі. Зелене яблуко, липовий цвіт, морська солонуватість.' } },
-  { id: 'chardonnay-22', name: { en: 'Chardonnay', uk: 'Шардоне' }, year: 2022, style: { en: 'White, dry', uk: 'Біле сухе' }, abv: '12.5%', price: 450, tone: '#e0c066', glass: '#c9d2a6', capsule: '#c49a5a',
+  { id: 'chardonnay-22', photo: '1742838929413-aba24802a481', name: { en: 'Chardonnay', uk: 'Шардоне' }, year: 2022, style: { en: 'White, dry', uk: 'Біле сухе' }, abv: '12.5%', price: 450, tone: '#e0c066', glass: '#c9d2a6', capsule: '#c49a5a',
     notes: { en: 'Six months on the lees. Pear, cream and a touch of hazelnut.', uk: 'Пів року на осаді. Груша, вершки, легкий лісовий горіх.' } },
-  { id: 'merlot-rose-23', name: { en: 'Merlot Rosé', uk: 'Мерло Розе' }, year: 2023, style: { en: 'Rosé, dry', uk: 'Рожеве сухе' }, abv: '12%', price: 380, tone: '#e58b86', glass: '#f2d5cf', capsule: '#e58b86',
+  { id: 'merlot-rose-23', photo: '1676024461918-ecf0b55674c7', name: { en: 'Merlot Rosé', uk: 'Мерло Розе' }, year: 2023, style: { en: 'Rosé, dry', uk: 'Рожеве сухе' }, abv: '12%', price: 380, tone: '#e58b86', glass: '#f2d5cf', capsule: '#e58b86',
     notes: { en: 'Strawberry, grapefruit, fresh mint. A wine for long summer evenings.', uk: 'Полуниця, грейпфрут, свіжа мʼята. Вино для довгого літнього вечора.' } },
-  { id: 'brut-rose-22', name: { en: 'Brut Rosé', uk: 'Брют Розе' }, year: 2022, style: { en: 'Sparkling, brut', uk: 'Ігристе брют' }, abv: '12%', price: 560, tone: '#efa79a', glass: '#1d2519', capsule: '#c49a5a',
+  { id: 'brut-rose-22', photo: '1652284299342-21749ba9baa8', name: { en: 'Brut Rosé', uk: 'Брют Розе' }, year: 2022, style: { en: 'Sparkling, brut', uk: 'Ігристе брют' }, abv: '12%', price: 560, tone: '#efa79a', glass: '#1d2519', capsule: '#c49a5a',
     notes: { en: 'Traditional method, 18 months on yeast. Fine bead and a brioche note.', uk: 'Класичний метод, 18 місяців на дріжджах. Тонкий перляж і нота бріош.' } },
 ];
 
