@@ -18,7 +18,8 @@ html.lenis, html.lenis body { height: auto; }
 
 /* Split headings stay hidden until GSAP has measured their lines */
 .js:not(.reduced) [data-split] { visibility: hidden; }
-.split-line { padding-bottom: 0.06em; margin-bottom: -0.06em; }
+/* room for descenders inside the line masks */
+.split-line-mask { padding-block: 0.12em 0.2em; margin-block: -0.12em -0.2em; padding-inline: 0.1em; margin-inline: -0.1em; }
 
 /* Header states */
 [data-header] { transition: transform .5s cubic-bezier(.2,.7,.1,1), background-color .4s ease, color .4s ease, box-shadow .4s ease; }
