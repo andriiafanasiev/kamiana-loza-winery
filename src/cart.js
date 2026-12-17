@@ -1,5 +1,6 @@
 // Tiny order cart. Saved in localStorage when the browser allows it.
-import { wines, uah, img } from './data.js';
+import { wines, uah } from './data.js';
+import { bottle } from './bottle.js';
 import { t, lang } from './lib/i18n.js';
 
 const L = (en, uk) => (lang === 'uk' ? uk : en);
@@ -106,7 +107,7 @@ export function initCartUI() {
           .map(
             ({ wine: w, qty }) => `
         <li class="flex gap-4 border-b border-stone/10 py-4">
-          <img src="${img(w.photo, 120, 160)}" alt="" class="h-16 w-12 shrink-0 rounded-lg object-cover" />
+          <div class="mini" style="--bg:${w.bg}">${bottle(w, 90)}</div>
           <div class="grow">
             <p class="font-display text-xl">${t(w.name)} ${w.year}</p>
             <p class="text-sm text-stone/60">${uah(w.price)}</p>
