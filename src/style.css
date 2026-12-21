@@ -105,7 +105,7 @@ body { background: var(--color-cellar); color: var(--color-stone); font-family: 
 .range-names i { font-style: normal; }
 .range-names span[data-on] { opacity: .95; transform: none; }
 .line { position: absolute; inset: 0; }
-.slot { --h: 78svh; position: absolute; left: 50%; bottom: 5svh; width: calc(var(--h) * .2756); transform: translateX(calc(-50% + (var(--i) - var(--p)) * min(38vw, 44rem))) scale(calc(1 - var(--d) * .2)) rotate(calc((var(--i) - var(--p)) * 4deg)); transform-origin: 50% 100%; filter: brightness(calc(1 - var(--d) * .32)) drop-shadow(0 2rem 2.4rem rgb(0 0 0 / .45)); will-change: transform; }
+.slot { --h: 78svh; position: absolute; left: 50%; bottom: 5svh; width: calc(var(--h) * .2756); transform: translateX(calc(-50% + (var(--i) - var(--p)) * min(43vw, 50rem))) scale(calc(1 - var(--d) * .2)) rotate(calc((var(--i) - var(--p)) * 4deg)); transform-origin: 50% 100%; filter: brightness(calc(1 - var(--d) * .45)) drop-shadow(0 2rem 2.4rem rgb(0 0 0 / .45)); will-change: transform; }
 .slot[data-on] { z-index: 2; pointer-events: none; }
 .card { position: absolute; z-index: 3; left: 2.5rem; right: 2.5rem; bottom: 2.4rem; display: flex; align-items: flex-end; justify-content: space-between; opacity: 0; transition: opacity .3s; pointer-events: none; }
 .card[data-on] { opacity: 1; transition: opacity .5s .2s; }
