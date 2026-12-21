@@ -14,107 +14,382 @@
 
 @import "./lib/base.css";
 
-:root { --focus: var(--color-gold); }
+:root {
+  --focus: var(--color-gold);
+}
 
 @layer components {
-  .btn { @apply inline-flex items-center gap-2 rounded-full px-7 py-4 text-[15px] font-medium transition-[background-color,color,border-color] duration-300; }
-  .btn-gold { @apply bg-gold text-cellar hover:bg-stone; }
-  .btn-glass { @apply border border-stone/30 bg-stone/5 text-stone backdrop-blur-sm hover:bg-stone hover:text-cellar; }
-  .btn-wine { @apply bg-wine text-stone hover:bg-cellar; }
-  .nav-link { @apply relative py-2 opacity-80 transition-opacity hover:opacity-100; }
-  .nav-link::after { content: ""; @apply absolute bottom-0 left-0 h-px w-full origin-right scale-x-0 bg-gold transition-transform duration-500; }
-  .nav-link:hover::after { @apply origin-left scale-x-100; }
-  .lang { @apply inline-flex rounded-full border border-current/25 p-1 text-xs font-semibold; }
-  .lang button { @apply rounded-full px-3 py-1.5 opacity-60 transition; }
-  .lang button[aria-pressed="true"] { @apply bg-gold text-cellar opacity-100; }
-  .kicker { @apply flex items-center gap-3 text-sm tracking-wide text-ink/60; }
-  .kicker::before { content: ""; @apply h-px w-10 bg-gold; }
-  .kicker-dark { @apply text-stone/60; }
-  .link { @apply underline decoration-current/30 underline-offset-4 transition hover:decoration-current; }
-  .field { @apply w-full rounded-[14px] border border-ink/15 bg-white/60 px-4 py-3.5 font-normal outline-none transition focus:border-wine; }
-  .option-box { @apply flex items-center justify-between gap-4 rounded-[16px] border border-ink/12 px-5 py-4 transition; }
-  .option:hover .option-box { @apply border-ink/35; }
-  .peer:checked + .option-box { @apply border-wine bg-wine text-stone; }
-  .peer:focus-visible + .option-box { @apply outline-2 outline-offset-2 outline-wine; }
-  .qty { @apply grid size-8 place-items-center rounded-full border border-stone/25 transition hover:bg-stone hover:text-cellar; }
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-full px-7 py-4 text-[15px] font-medium transition-[background-color,color,border-color] duration-300;
+  }
+  .btn-gold {
+    @apply bg-gold text-cellar hover:bg-stone;
+  }
+  .btn-glass {
+    @apply border border-stone/30 bg-stone/5 text-stone backdrop-blur-sm hover:bg-stone hover:text-cellar;
+  }
+  .btn-wine {
+    @apply bg-wine text-stone hover:bg-cellar;
+  }
+  .nav-link {
+    @apply relative py-2 opacity-80 transition-opacity hover:opacity-100;
+  }
+  .nav-link::after {
+    content: "";
+    @apply absolute bottom-0 left-0 h-px w-full origin-right scale-x-0 bg-gold transition-transform duration-500;
+  }
+  .nav-link:hover::after {
+    @apply origin-left scale-x-100;
+  }
+  .lang {
+    @apply inline-flex rounded-full border border-current/25 p-1 text-xs font-semibold;
+  }
+  .lang button {
+    @apply rounded-full px-3 py-1.5 opacity-60 transition;
+  }
+  .lang button[aria-pressed="true"] {
+    @apply bg-gold text-cellar opacity-100;
+  }
+  .kicker {
+    @apply flex items-center gap-3 text-sm tracking-wide text-ink/60;
+  }
+  .kicker::before {
+    content: "";
+    @apply h-px w-10 bg-gold;
+  }
+  .kicker-dark {
+    @apply text-stone/60;
+  }
+  .link {
+    @apply underline decoration-current/30 underline-offset-4 transition hover:decoration-current;
+  }
+  .field {
+    @apply w-full rounded-[14px] border border-ink/15 bg-white/60 px-4 py-3.5 font-normal outline-none transition focus:border-wine;
+  }
+  .option-box {
+    @apply flex items-center justify-between gap-4 rounded-[16px] border border-ink/12 px-5 py-4 transition;
+  }
+  .option:hover .option-box {
+    @apply border-ink/35;
+  }
+  .peer:checked + .option-box {
+    @apply border-wine bg-wine text-stone;
+  }
+  .peer:focus-visible + .option-box {
+    @apply outline-2 outline-offset-2 outline-wine;
+  }
+  .qty {
+    @apply grid size-8 place-items-center rounded-full border border-stone/25 transition hover:bg-stone hover:text-cellar;
+  }
 }
 
-[data-header].is-scrolled { background: rgb(20 16 14 / 0.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+[data-header].is-scrolled {
+  background: rgb(20 16 14 / 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
 
 /* Wine cards */
-.wine-card { @apply relative flex w-[78vw] max-w-[340px] flex-col rounded-[26px] bg-cellar2 p-6 transition-colors duration-500 lg:w-[340px]; }
-.wine-card:hover { background: color-mix(in srgb, var(--tone) 30%, #2e1d20); }
-.wine-photo { @apply relative m-0 aspect-[4/5] overflow-hidden rounded-[18px] bg-cellar; }
-.wine-photo img { @apply size-full object-cover transition-transform duration-700 ease-[cubic-bezier(.2,.7,.1,1)]; }
-.wine-card:hover .wine-photo img { transform: scale(1.05); }
-
-.season img { @apply transition-transform duration-[1.2s] ease-[cubic-bezier(.2,.7,.1,1)]; }
-.season:hover img { @apply scale-[1.05]; }
-
-.tasting img { @apply transition-transform duration-[1.2s] ease-[cubic-bezier(.2,.7,.1,1)]; }
-.tasting:hover img { @apply scale-[1.05]; }
-
-/* Cart drawer */
-.drawer { transform: translateX(100%); transition: transform .7s cubic-bezier(.7,0,.2,1); }
-.drawer.is-open { transform: none; }
-.drawer-backdrop { opacity: 0; pointer-events: none; transition: opacity .5s; }
-.drawer-open .drawer-backdrop { opacity: 1; pointer-events: auto; }
-.drawer-open { overflow: hidden; }
-.drawer .field { @apply border-stone/20 bg-cellar2 text-stone; }
-
-html { scroll-padding-top: 76px }
-[data-menu] { overflow-y:auto;gap:24px }
-[data-menu] nav { font-size:clamp(24px,7.6vw,42px) }
-@media(max-width:1150px){[data-header] nav{gap:0.65rem;font-size:13px}[data-header] .btn{padding-inline:1rem}}
-
-html[lang="uk"] [lang="en"],html[lang="en"] [lang="uk"] {display:none!important}
-
-.font-display{font-weight:500;letter-spacing:-.04em}
-[data-header]{border-bottom:1px solid #fff3}
-[data-header] a[href="#top"] span{font-size:21px;letter-spacing:-.02em}
-[data-header] .btn,.btn{border-radius:3px}
-#top{min-height:max(630px,100svh);display:grid;place-items:center;background:#241805;position:relative;isolation:isolate;overflow:hidden;color:#fff7e8;padding:132px 4vw 150px}
-.estate,.estate img,.estate::after {position:absolute;inset:0;width:100%;height:100%}
-.estate{z-index:-1}
-.estate img{object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1s,transform 8s}
-.estate img.shown{opacity:1;transform:scale(1)}
-.estate::after{content:'';background:linear-gradient(180deg,#130a04ab, #2c140b88 32%,#1c110880 53%,#27130842 67%,#170a07bb)}
-.label{text-align:center;text-shadow:0 3px 30px #17070040}
-.origin,.label a,.album{font-size:12px;text-transform:uppercase;letter-spacing:.17em}
-.origin{display:flex;gap:20px;align-items:center;justify-content:center}
-.origin:before,.origin:after{content:'';height:1px;width:50px;background:#fff9}
-.label h1{font:500 min(13.3vw,218px)/.92 cormorant-garamond;letter-spacing:-.047em;margin:28px 0}
-.label h1 i{font-weight:400}
-.cellar-copy{font:italic 500 clamp(24px,2.3vw,38px)/1.2 cormorant-garamond}
-.label a{display:inline-flex;align-items:center;gap:36px;border-bottom:1px solid #fff;padding-bottom:10px;margin-top:50px;transition:gap .4s}
-.label a:hover{gap:60px}
-.label a span:last-child{font-size:20px}
-.album{position:absolute;bottom:4vh;left:5vw;right:5vw;display:flex;align-items:center;gap:12px;white-space:pre}
-.rule{height:1px;flex:1;margin:0 1.5vw;background:#fff5}
-.album button,.shelf-control button{width:48px;height:48px;border-radius:50%;border:1px solid #fff7;font-size:20px;transition:.3s}
-.album button:hover,.shelf-control button:hover{color:#28190b;background:#fff4e7}
-.shelf-control{display:flex;gap:8px;justify-content:flex-end;max-width:1440px;margin:26px auto 0;padding:0 40px}
-[data-wine-track]{margin-top:20px;scroll-padding-inline:40px;padding-left:max(40px,50vw - 680px)}
-.wine-card,.wine-photo,.tasting,.season>div{border-radius:3px}
-.wine-photo{background:radial-gradient(at top left,#fff9eb,#d1bda1)}
-.wine-photo img{object-fit:contain;filter:drop-shadow(12px 8px 6px #220b0055)}
-.wine-card:hover img{transform:scale(1.06) rotate(5deg)}
-#book form{border-radius:0;border-top:1px solid #806746}
-@media(max-width:760px){
- [data-header] a[href="#top"] span{white-space:nowrap;font-size:15px}
- [data-header]>div{padding-inline:14px;gap:8px}
- [data-header]>div>div{gap:4px}
- .label h1{font-size:23vw;line-height:.84;margin:26px 0 30px}
- .label h1 i{display:block}
- .cellar-copy{max-width:24ch;margin:auto;line-height:1.05}
- .origin,.album{font-size:10px;letter-spacing:.12em}
- .album{gap:6px}
- .album button{width:42px;height:42px}
- .origin{gap:8px}
- .origin:before,.origin:after{width:20px}
- .shelf-control{padding-inline:20px}
- [data-wine-track]{padding-left:20px;scroll-padding-inline:20px}
- .wine-card{width:min(85vw,330px)}
- .wine-card button{padding-inline:12px}
+.wine-card {
+  @apply relative flex w-[78vw] max-w-[340px] flex-col rounded-[26px] bg-cellar2 p-6 transition-colors duration-500 lg:w-[340px];
+}
+.wine-card:hover {
+  background: color-mix(in srgb, var(--tone) 30%, #2e1d20);
+}
+.wine-photo {
+  @apply relative m-0 aspect-[4/5] overflow-hidden rounded-[18px] bg-cellar;
+}
+.wine-photo img {
+  @apply size-full object-cover transition-transform duration-700 ease-[cubic-bezier(.2,.7,.1,1)];
+}
+.wine-card:hover .wine-photo img {
+  transform: scale(1.05);
 }
 
+.season img {
+  @apply transition-transform duration-[1.2s] ease-[cubic-bezier(.2,.7,.1,1)];
+}
+.season:hover img {
+  @apply scale-[1.05];
+}
+
+.tasting img {
+  @apply transition-transform duration-[1.2s] ease-[cubic-bezier(.2,.7,.1,1)];
+}
+.tasting:hover img {
+  @apply scale-[1.05];
+}
+
+/* Cart drawer */
+.drawer {
+  transform: translateX(100%);
+  transition: transform 0.7s cubic-bezier(0.7, 0, 0.2, 1);
+}
+.drawer.is-open {
+  transform: none;
+}
+.drawer-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s;
+}
+.drawer-open .drawer-backdrop {
+  opacity: 1;
+  pointer-events: auto;
+}
+.drawer-open {
+  overflow: hidden;
+}
+.drawer .field {
+  @apply border-stone/20 bg-cellar2 text-stone;
+}
+
+html {
+  scroll-padding-top: 76px;
+}
+[data-menu] {
+  overflow-y: auto;
+  gap: 24px;
+}
+[data-menu] nav {
+  font-size: clamp(24px, 7.6vw, 42px);
+}
+@media (max-width: 1150px) {
+  [data-header] nav {
+    gap: 0.65rem;
+    font-size: 13px;
+  }
+  [data-header] .btn {
+    padding-inline: 1rem;
+  }
+}
+
+html[lang="uk"] [lang="en"],
+html[lang="en"] [lang="uk"] {
+  display: none !important;
+}
+
+.font-display {
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+[data-header] {
+  border-bottom: 1px solid #fff3;
+}
+[data-header] a[href="#top"] span {
+  font-size: 21px;
+  letter-spacing: -0.02em;
+}
+[data-header] .btn,
+.btn {
+  border-radius: 3px;
+}
+#top {
+  min-height: max(630px, 100svh);
+  display: grid;
+  place-items: center;
+  background: #241805;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff7e8;
+  padding: 132px 4vw 150px;
+}
+.estate,
+.estate img,
+.estate::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.estate {
+  z-index: -1;
+}
+.estate img {
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.08);
+  transition:
+    opacity 1s,
+    transform 8s;
+}
+.estate img.shown {
+  opacity: 1;
+  transform: scale(1);
+}
+.estate::after {
+  content: "";
+  background: linear-gradient(180deg, #130a04ab, #2c140b88 32%, #1c110880 53%, #27130842 67%, #170a07bb);
+}
+.label {
+  text-align: center;
+  text-shadow: 0 3px 30px #17070040;
+}
+.origin,
+.label a,
+.album {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.17em;
+}
+.origin {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+.origin:before,
+.origin:after {
+  content: "";
+  height: 1px;
+  width: 50px;
+  background: #fff9;
+}
+.label h1 {
+  font: 500 min(13.3vw, 218px)/0.92 cormorant-garamond;
+  letter-spacing: -0.047em;
+  margin: 28px 0;
+}
+.label h1 i {
+  font-weight: 400;
+}
+.cellar-copy {
+  font: italic 500 clamp(24px, 2.3vw, 38px)/1.2 cormorant-garamond;
+}
+.label a {
+  display: inline-flex;
+  align-items: center;
+  gap: 36px;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 10px;
+  margin-top: 50px;
+  transition: gap 0.4s;
+}
+.label a:hover {
+  gap: 60px;
+}
+.label a span:last-child {
+  font-size: 20px;
+}
+.album {
+  position: absolute;
+  bottom: 4vh;
+  left: 5vw;
+  right: 5vw;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: pre;
+}
+.rule {
+  height: 1px;
+  flex: 1;
+  margin: 0 1.5vw;
+  background: #fff5;
+}
+.album button,
+.shelf-control button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #fff7;
+  font-size: 20px;
+  transition: 0.3s;
+}
+.album button:hover,
+.shelf-control button:hover {
+  color: #28190b;
+  background: #fff4e7;
+}
+.shelf-control {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  max-width: 1440px;
+  margin: 26px auto 0;
+  padding: 0 40px;
+}
+[data-wine-track] {
+  margin-top: 20px;
+  scroll-padding-inline: 40px;
+  padding-left: max(40px, 50vw - 680px);
+}
+.wine-card,
+.wine-photo,
+.tasting,
+.season > div {
+  border-radius: 3px;
+}
+.wine-photo {
+  background: radial-gradient(at top left, #fff9eb, #d1bda1);
+}
+.wine-photo img {
+  object-fit: contain;
+  filter: drop-shadow(12px 8px 6px #220b0055);
+}
+.wine-card:hover img {
+  transform: scale(1.06) rotate(5deg);
+}
+#book form {
+  border-radius: 0;
+  border-top: 1px solid #806746;
+}
+@media (max-width: 760px) {
+  [data-header] a[href="#top"] span {
+    white-space: nowrap;
+    font-size: 15px;
+  }
+  [data-header] > div {
+    padding-inline: 14px;
+    gap: 8px;
+  }
+  [data-header] > div > div {
+    gap: 4px;
+  }
+  .label h1 {
+    font-size: 23vw;
+    line-height: 0.84;
+    margin: 26px 0 30px;
+  }
+  .label h1 i {
+    display: block;
+  }
+  .cellar-copy {
+    max-width: 24ch;
+    margin: auto;
+    line-height: 1.05;
+  }
+  .origin,
+  .album {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+  }
+  .album {
+    gap: 6px;
+  }
+  .album button {
+    width: 42px;
+    height: 42px;
+  }
+  .origin {
+    gap: 8px;
+  }
+  .origin:before,
+  .origin:after {
+    width: 20px;
+  }
+  .shelf-control {
+    padding-inline: 20px;
+  }
+  [data-wine-track] {
+    padding-left: 20px;
+    scroll-padding-inline: 20px;
+  }
+  .wine-card {
+    width: min(85vw, 330px);
+  }
+  .wine-card button {
+    padding-inline: 12px;
+  }
+}
