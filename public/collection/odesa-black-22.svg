@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 480">
+ <defs>
+ <linearGradient id="body"><stop stop-color="#110c0a"/><stop offset=".12" stop-color="#17200f"/><stop offset=".19" stop-color="#fff" stop-opacity=".24"/><stop offset=".27" stop-color="#17200f"/><stop offset=".65" stop-color="#14110f" stop-opacity=".41"/><stop offset=".9" stop-color="#17200f"/><stop offset="1" stop-color="#17150f"/></linearGradient>
+ <linearGradient id="shine"><stop stop-opacity=".55"/><stop offset=".16" stop-color="#fff" stop-opacity=".23"/><stop offset=".42" stop-color="#fff" stop-opacity=".04"/><stop offset=".84" stop-opacity=".1"/><stop offset="1" stop-opacity=".69"/></linearGradient>
+ <path id="silhouette" d="M101 27h38l2 118c0 32 41 29 41 73v218q0 18-18 18H76q-18 0-18-18V218c0-44 41-41 41-73Z"/>
+ </defs>
+ <ellipse cx="120" cy="454" rx="65" ry="4" opacity=".24"/>
+ <use href="#silhouette" fill="#2c0a14"/><use href="#silhouette" fill="url(#body)"/>
+ <rect x="99" y="22" width="42" height="86" rx="3" fill="#1d2519"/>
+ <rect x="99" y="22" width="42" height="86" rx="3" fill="url(#shine)"/>
+ <rect x="97" y="26" width="46" height="17" rx="4" fill="#1d2519"/><rect x="97" y="26" width="46" height="17" rx="4" fill="url(#shine)"/>
+ <path d="M99 100h42" stroke="#e6c28e" stroke-width="2"/>
+ <rect x="58" y="236" width="124" height="152" fill="#f6efdf"/>
+ <g font-family="Georgia,serif" fill="#411423" text-anchor="middle">
+ <text x="120" y="258" font-size="8" letter-spacing="2">KAMIANA LOZA</text>
+ <text x="120" y="294" font-size="25" font-style="italic">Kℒ</text><path d="M60 312q28 -18 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/><path d="M60 314q28 -17 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/><path d="M60 316q28 -16 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/><path d="M60 318q28 -15 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/><path d="M60 320q28 -14 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/><path d="M60 322q28 -13 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/><path d="M60 324q28 -12 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/><path d="M60 326q28 -11 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/><path d="M60 328q28 -10 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/><path d="M60 330q28 -9 48 -6 t42 0 t30 -4" fill="none" stroke="#1d2519" stroke-width=".8"/>
+ <text x="120" y="353" font-size="12">Odesa Black</text>
+ <text x="120" y="374" font-size="9" letter-spacing="2">2022</text></g>
+ <rect x="58" y="236" width="124" height="152" fill="url(#shine)" opacity=".6"/>
+ </svg>

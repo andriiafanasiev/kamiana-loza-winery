@@ -4,7 +4,7 @@ import { uk } from './uk.js';
 import { wines, tastings, seasons, img, uah } from './data.js';
 import { initCartUI } from './cart.js';
 import { initUI } from './lib/ui.js';
-import { initMotion, gsap, reduced, horizontalScroll } from './lib/motion.js';
+import { initMotion, gsap, reduced } from './lib/motion.js';
 
 applyDict(uk);
 const L = (en, ukText) => (lang === 'uk' ? ukText : en);
@@ -78,13 +78,27 @@ initUI();
 langSwitch();
 initCartUI();
 initMotion();
-horizontalScroll(document.querySelector('.wines'), document.querySelector('[data-wine-track]'));
 
-// Hero entrance
-const heroIn = document.querySelectorAll('.hero-in');
-if (reduced) heroIn.forEach((el) => (el.style.opacity = 1));
-else {
-  gsap.to(heroIn, { opacity: 1, y: 0, duration: 1.2, ease: 'expo.out', stagger: 0.12, delay: 0.6 });
-  gsap.fromTo('.hero-bg', { scale: 1.18 }, { scale: 1, duration: 2.6, ease: 'expo.out' });
-  gsap.to('.hero-bg', { yPercent: 12, ease: 'none', scrollTrigger: { trigger: '[data-hero]', start: 'top top', end: 'bottom top', scrub: true } });
+
+const frames = [L('Vineyard', 'Виноградник'), L('Autumn', 'Осінь'), L('Cellar', 'Погріб')];
+const slides = [...document.querySelectorAll('.estate img')];
+let index = 0;
+function showFrame(delta) {
+  index = (index + delta + slides.length) % slides.length;
+  slides.forEach((img, i) => img.classList.toggle('shown', i === index));
+  document.querySelector('[data-frame]').textContent = `0${index + 1}  /  03      ${frames[index]}`;
+}
+showFrame(0);
+document.querySelectorAll('[data-move]').forEach(btn => {
+  const dir = Number(btn.dataset.move);
+  btn.setAttribute('aria-label',dir < 0 ? L('Previous photo','Попереднє фото') : L('Next photo','Наступне фото'));
+  btn.onclick = () => showFrame(dir);
+});
+if (!reduced) gsap.from('.label > *',{ y: 22, opacity: 0, duration: 1, ease:'expo.out', stagger:.08 });
+
+const shelf = document.querySelector('[data-wine-track]');
+for(const button of document.querySelectorAll('[data-shift]')){
+  const direction=Number(button.dataset.shift);
+  button.setAttribute('aria-label',direction<0?L('Previous wine','Попереднє вино'):L('Next wine','Наступне вино'));
+  button.onclick=()=>shelf.scrollBy({left: direction*(shelf.firstElementChild.offsetWidth+20),behavior: reduced?'instant':'smooth'});
 }
