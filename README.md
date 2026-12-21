@@ -1,13 +1,27 @@
 # Kamiana Loza
 
-[Українська](https://andriiafanasiev.github.io/kamiana-loza-winery/?lang=uk) · [English](https://andriiafanasiev.github.io/kamiana-loza-winery/?lang=en) · [Portfolio](https://andriiafanasiev.github.io/portfolio/)
+Demo website for a fictional family winery near Prymorske, Odesa region. English by default with a Ukrainian switch.
 
-Winery with an interactive photo album, seven illustrated bottle labels, a wine shelf and a cart stored in this browser. Booking and delivery forms preview the flow locally. No payments or reservations are made.
+**Live:** https://andriiafanasiev.github.io/kamiana-loza-winery/
 
-## Development
+## Features
 
-Use Node.js 22 and run `npm ci`, then `npm run dev`. Build for GitHub Pages with `npm run build` and inspect the result with `npm run preview`. A push to main deploys the contents of `dist`.
+- Full-screen hero with a slow zoom and parallax on the photo
+- Wine range as a pinned horizontal scroll on desktop and a swipe row on phones, each wine with its own bottle photo
+- Order cart in a side drawer (kept in localStorage) with a free-delivery progress bar and checkout form
+- Seasons of the vineyard, three tastings and a booking form
+- EN / UA language switch (`?lang=uk` also works)
 
-## Assets
+## Stack
 
-[Photography credits and individual licenses](https://andriiafanasiev.github.io/kamiana-loza-winery/credits.html) are included in `public/credits.html`. The photos are illustrative and do not identify the business, staff or completed client work. Fontsource typefaces and licenses are in `public/fonts`.
+Vite, Tailwind CSS v4, GSAP (ScrollTrigger, SplitText), Lenis. Photos from Unsplash.
+
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+Deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
+
+This is a portfolio demo: the winery, the family and the prices are fictional, and the forms send nothing.

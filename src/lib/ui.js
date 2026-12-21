@@ -1,4 +1,4 @@
-// Interface behaviour shared by every page: header, menu, tabs, accordions, local forms.
+// Interface behaviour shared by every page: header, menu, tabs, accordions, demo forms.
 import { gsap, reduced } from './motion.js';
 import { lang } from './i18n.js';
 
@@ -32,7 +32,7 @@ export function menu() {
       gsap.fromTo(links, { yPercent: 110 }, { yPercent: 0, duration: 0.9, ease: 'expo.out', stagger: 0.06, delay: 0.15 });
     }
   };
-  set(false);
+  panel.setAttribute('inert', '');
   btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
   panel.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => set(false)));
   window.addEventListener('keydown', (e) => {
@@ -51,11 +51,7 @@ export function stickyCta() {
   const target = document.querySelector(cta.dataset.stickyCta);
   let pastHero = false;
   let nearTarget = false;
-  const update = () => {
-    cta.classList.toggle('is-visible', pastHero && !nearTarget);
-    cta.inert = !pastHero || nearTarget;
-  };
-  update();
+  const update = () => cta.classList.toggle('is-visible', pastHero && !nearTarget);
   new IntersectionObserver(([e]) => {
     pastHero = !e.isIntersecting;
     update();
@@ -107,31 +103,13 @@ export function accordions() {
   });
 }
 
-// Local forms: validate, then swap the form for its success message (no backend)
-export function localForms() {
-  document.querySelectorAll('form[data-local-form]').forEach((form) => {
+// Demo forms: validate, then swap the form for its success message (no backend)
+export function demoForms() {
+  document.querySelectorAll('form[data-demo-form]').forEach((form) => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       if (!form.reportValidity()) return;
-      const done = document.getElementById(form.dataset.localForm);
-      const summary = document.createElement('p');
-      summary.className = 'my-5 whitespace-pre-line';
-      summary.textContent = Array.from(form.elements)
-        .filter(field => field.name && !field.disabled && (field.type !== 'radio' || field.checked))
-        .map(field => field.selectedOptions?.[0]?.textContent ?? field.value)
-        .filter(Boolean).join(' · ');
-      const back = document.createElement('button');
-      back.type = 'button';
-      back.className = 'link';
-      back.textContent = lang === 'uk' ? 'Редагувати' : 'Edit details';
-      back.addEventListener('click', () => {
-        form.hidden = false;
-        done.hidden = true;
-        summary.remove();
-        back.remove();
-        form.querySelector('input, select')?.focus();
-      });
-      done.append(summary, back);
+      const done = document.getElementById(form.dataset.demoForm);
       form.hidden = true;
       done.hidden = false;
       done.focus();
@@ -160,7 +138,7 @@ export function initUI() {
   stickyCta();
   tabs();
   accordions();
-  localForms();
+  demoForms();
   rowControls();
   year();
 }
