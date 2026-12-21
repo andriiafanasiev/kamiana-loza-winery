@@ -27,7 +27,7 @@ export function smoothScroll() {
 export function scrollToTarget(target) {
   const el = typeof target === 'string' ? document.querySelector(target) : target;
   if (!el) return;
-  if (lenis) lenis.scrollTo(el, { offset: -8, duration: 1.2 });
+  if (lenis) lenis.scrollTo(el, { offset: -76, duration: 1.2 });
   else el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
 }
 

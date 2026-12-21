@@ -8,8 +8,8 @@
   --color-paper: #f3efe8;
   --color-ink: #1d1713;
   --color-gold: #c49a5a;
-  --font-display: "Playfair Display", Georgia, serif;
-  --font-sans: "Golos Text", system-ui, sans-serif;
+  --font-display: "cormorant-garamond", sans-serif;
+  --font-sans: "golos-text", system-ui, sans-serif;
 }
 
 @import "./lib/base.css";
@@ -65,3 +65,8 @@
 .hero-in { opacity: 1; }
 .js:not(.reduced) .hero-in { opacity: 0; transform: translateY(24px); }
 .reduced [data-wine-track] { overflow-x: auto; }
+
+html { scroll-padding-top: 76px }
+[data-menu] { overflow-y:auto;gap:24px }
+[data-menu] nav { font-size:clamp(24px,7.6vw,42px) }
+@media(max-width:1150px){[data-header] nav{gap:0.65rem;font-size:13px}[data-header] .btn{padding-inline:1rem}}
