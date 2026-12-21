@@ -114,6 +114,24 @@ export function localForms() {
       e.preventDefault();
       if (!form.reportValidity()) return;
       const done = document.getElementById(form.dataset.localForm);
+      const summary = document.createElement('p');
+      summary.className = 'my-5 whitespace-pre-line';
+      summary.textContent = Array.from(form.elements)
+        .filter(field => field.name && !field.disabled && (field.type !== 'radio' || field.checked))
+        .map(field => field.selectedOptions?.[0]?.textContent ?? field.value)
+        .filter(Boolean).join(' · ');
+      const back = document.createElement('button');
+      back.type = 'button';
+      back.className = 'link';
+      back.textContent = lang === 'uk' ? 'Редагувати' : 'Edit details';
+      back.addEventListener('click', () => {
+        form.hidden = false;
+        done.hidden = true;
+        summary.remove();
+        back.remove();
+        form.querySelector('input, select')?.focus();
+      });
+      done.append(summary, back);
       form.hidden = true;
       done.hidden = false;
       done.focus();

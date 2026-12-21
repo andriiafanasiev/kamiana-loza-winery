@@ -8,7 +8,7 @@
     <meta name="theme-color" content="#14100e" />
     <meta property="og:title" content="Kamiana Loza · Family winery" />
     <meta property="og:description" content="Wine from the limestone slopes above the Black Sea. Tastings daily." />
-    <meta property="og:image" content="https://images.unsplash.com/photo-1558138818-34316d616e44?auto=format&fit=crop&w=1200&h=630&q=80" />
+    <meta property="og:image" content="https://andriiafanasiev.github.io/kamiana-loza-winery/photos/cover.webp" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <script>document.documentElement.classList.add('js')</script>
     <script type="module" src="/src/main.js"></script>
@@ -59,31 +59,25 @@
 
     <main id="main">
       <!-- Hero -->
-      <section id="top" data-hero class="relative flex min-h-[100svh] flex-col justify-end overflow-hidden bg-cellar text-stone">
-        <div class="absolute inset-0"><img src="https://images.unsplash.com/photo-1558138818-34316d616e44?auto=format&fit=crop&w=2200&q=80" alt="Vines at sunset with hills behind them" data-t-attr="alt:hero.alt" class="hero-bg size-full object-cover" fetchpriority="high" /></div>
-        <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(20,16,14,.55)_0%,rgba(20,16,14,.15)_35%,rgba(20,16,14,.85)_100%)]"></div>
-        <div class="relative mx-auto w-full max-w-[1440px] px-5 pb-12 pt-40 lg:px-10 lg:pb-16">
-          <p class="hero-in text-center text-sm tracking-[0.2em] text-gold" data-t="hero.kicker">FAMILY WINERY · PRYMORSKE, ODESA REGION</p>
-          <h1 data-split="load" class="mx-auto mt-6 max-w-5xl text-center font-display text-[clamp(2.9rem,7.6vw,7.4rem)] leading-[0.98] tracking-[-0.015em]" data-t="hero.title">Wine from the limestone slopes above the Black Sea</h1>
-          <div class="hero-in mt-10 flex flex-wrap justify-center gap-3">
-            <a href="#book" class="btn btn-gold" data-magnetic data-t="cta.book">Book a tasting</a>
-            <a href="#wines" class="btn btn-glass" data-t="cta.wines">Explore the wines</a>
-          </div>
-          <dl class="hero-in mt-16 grid grid-cols-3 gap-4 border-t border-stone/20 pt-6 text-center text-sm md:mx-auto md:max-w-3xl">
-            <div><dd class="font-display text-[clamp(1.8rem,3.4vw,2.8rem)] leading-none" data-count="12">12</dd><dt class="mt-2 text-stone/60" data-t="hero.s1">hectares of vines</dt></div>
-            <div><dd class="font-display text-[clamp(1.8rem,3.4vw,2.8rem)] leading-none" data-count="7">7</dd><dt class="mt-2 text-stone/60" data-t="hero.s2">wines in the range</dt></div>
-            <div><dd class="font-display text-[clamp(1.8rem,3.4vw,2.8rem)] leading-none">4 km</dd><dt class="mt-2 text-stone/60" data-t="hero.s3">to the sea</dt></div>
-          </dl>
-        </div>
-      </section>
+      <section id="top" data-hero>
+  <div class="estate" aria-hidden="true"><img class="shown" src="./photos/cover.webp" fetchpriority="high" alt=""><img src="./photos/vines.webp" alt=""><img src="./photos/barrels.webp" alt=""></div>
+  <div class="label">
+  <p class="origin"><span lang="en">Family winery · Odesa region</span><span lang="uk">Сімейна виноробня · Одещина</span></p>
+  <h1><span lang="en">Kamiana <i>Loza</i></span><span lang="uk">Кам’яна <i>Лоза</i></span></h1>
+  <p class="cellar-copy"><span lang="en">Seven wines. Two generations. One hillside by the sea.</span><span lang="uk">Сім вин. Два покоління. Один схил біля моря.</span></p>
+  <a href="#wines"><span lang="en">Explore the wines</span><span lang="uk">Колекція вин</span> <span>↓</span></a>
+  </div>
+  <div class="album"><div aria-live="polite" data-frame></div><div class="rule"></div>
+  <button data-move="-1" aria-label="←">←</button><button data-move="1" aria-label="→">→</button></div>
+</section>
 
       <!-- Story -->
       <section class="py-24 md:py-36" aria-labelledby="story-title">
         <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-14 px-5 lg:grid-cols-12 lg:gap-8 lg:px-10">
           <div class="relative order-2 lg:order-1 lg:col-span-5">
             <div class="grid grid-cols-5 gap-4">
-              <div class="col-span-3 overflow-hidden rounded-t-full" data-reveal><img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=700&h=1000&q=80" alt="Dark grape bunches hanging on the vine" data-t-attr="alt:story.alt1" class="aspect-[7/10] w-full object-cover" loading="lazy" /></div>
-              <div class="col-span-2 mt-24 overflow-hidden rounded-[18px]" data-parallax="10"><img src="https://images.unsplash.com/photo-1726430957912-2e24baecb856?auto=format&fit=crop&w=500&h=700&q=80" alt="A bucket of white grapes tipped into a crate at harvest" data-t-attr="alt:story.alt2" class="aspect-[5/7] w-full object-cover" loading="lazy" /></div>
+              <div class="col-span-3 overflow-hidden rounded-t-full" data-reveal><img src="./photos/leaf.webp" alt="" class="aspect-[7/10] w-full object-cover" loading="lazy" /></div>
+              <div class="col-span-2 mt-24 overflow-hidden rounded-[18px]" data-parallax="10"><img src="./photos/bottles.webp" alt="" class="aspect-[5/7] w-full object-cover" loading="lazy" /></div>
             </div>
           </div>
           <div class="order-1 lg:order-2 lg:col-span-6 lg:col-start-7 lg:pt-16">
@@ -103,7 +97,8 @@
           <h2 id="wines-title" data-split class="font-display text-[clamp(2.8rem,7vw,6.2rem)] leading-[0.95]" data-t="wines.title">The range</h2>
           <p class="max-w-sm text-stone/60" data-t="wines.lead">Seven wines, all from our own vines. Order by the bottle, delivered by Nova Poshta across Ukraine, free from 2 000 ₴.</p>
         </div>
-        <div data-wine-track class="row-track mt-14 gap-5 px-5 pb-24 scroll-px-5 md:pb-32 lg:overflow-visible lg:px-10"></div>
+        <div class="shelf-control"><button data-shift="-1" aria-label="←">←</button><button data-shift="1" aria-label="→">→</button></div>
+        <div data-wine-track class="row-track mt-14 gap-5 px-5 pb-24 scroll-px-5 md:pb-32 lg:px-10"></div>
       </section>
 
       <!-- Year -->
@@ -137,11 +132,12 @@
           <div class="lg:col-span-5">
             <p class="kicker" data-t="book.kicker">Reservations</p>
             <h2 id="book-title" data-split class="mt-5 font-display text-[clamp(2.8rem,6vw,5.4rem)] leading-[0.95]" data-t="book.title">Book a tasting</h2>
-            <p class="mt-6 max-w-sm text-ink/60" data-t="book.lead">Tell us the day and how many of you are coming. We reply within a few hours with the time.</p>
-            <div class="mt-10 hidden overflow-hidden rounded-[22px] lg:block" data-reveal><img src="https://images.unsplash.com/photo-1532634841-b462c3c62300?auto=format&fit=crop&w=800&h=560&q=80" alt="An oak barrel in close-up" data-t-attr="alt:book.alt" class="aspect-[10/7] w-full object-cover" loading="lazy" /></div>
+            <p class="mt-6 max-w-sm text-ink/60" data-t="book.lead">Choose a tasting, date and group size to plan your visit.</p>
+            <div class="mt-10 hidden overflow-hidden rounded-[22px] lg:block" data-reveal><img src="./photos/cellar.webp" alt="" class="aspect-[10/7] w-full object-cover" loading="lazy" /></div>
           </div>
           <div class="lg:col-span-6 lg:col-start-7">
             <form data-local-form="book-done" class="grid gap-6 rounded-[28px] bg-paper p-6 md:p-10" novalidate>
+ <p class="text-sm opacity-80" data-t="privacy">Local preview only. Use example details. No request will be sent.</p>
               <fieldset>
                 <legend class="text-sm font-semibold" data-t="book.which">Which tasting?</legend>
                 <div data-tasting-options class="mt-3 grid gap-2"></div>
@@ -152,11 +148,11 @@
                 <label class="grid gap-2 text-sm font-semibold"><span data-t="book.name">Name</span><input class="field" name="name" autocomplete="name" required /></label>
                 <label class="grid gap-2 text-sm font-semibold"><span data-t="book.phone">Phone</span><input class="field" name="phone" type="tel" autocomplete="tel" placeholder="+380" required /></label>
               </div>
-              <button class="btn btn-wine justify-center" data-t="book.send">Request booking</button>
+              <button class="btn btn-wine justify-center" data-t="book.send">Review details</button>
             </form>
             <div id="book-done" hidden tabindex="-1" class="rounded-[28px] bg-paper p-6 md:p-10">
-              <p class="font-display text-4xl" data-t="book.done">Thank you, see you soon</p>
-              <p class="mt-3 text-ink/60" data-t="book.doneText">We will confirm your time by phone within a few hours. This is a demo site, so nothing was sent.</p>
+              <p class="font-display text-4xl" data-t="book.done">Your details</p>
+              <p class="mt-3 text-ink/60" data-t="book.doneText">Only visible here. Nothing has been sent.</p>
             </div>
           </div>
         </div>
@@ -165,7 +161,7 @@
       <!-- Visit -->
       <section id="visit" class="relative overflow-hidden bg-cellar text-stone" aria-labelledby="visit-title">
         <div class="grid grid-cols-1 lg:grid-cols-2">
-          <div class="relative min-h-[360px] lg:min-h-[640px]"><img src="https://images.unsplash.com/photo-1783443799503-e1587f423bd0?auto=format&fit=crop&w=1400&h=1200&q=80" alt="Oak barrels under the brick arches of the cellar" data-t-attr="alt:visit.alt" class="absolute inset-0 size-full object-cover" loading="lazy" /></div>
+          <div class="relative min-h-[360px] lg:min-h-[640px]"><img src="./photos/barrels.webp" alt="" class="absolute inset-0 size-full object-cover" loading="lazy" /></div>
           <div class="px-5 py-20 lg:px-16 lg:py-28">
             <p class="kicker kicker-dark" data-t="visit.kicker">Visit</p>
             <h2 id="visit-title" data-split class="mt-5 font-display text-[clamp(2.6rem,5vw,4.6rem)] leading-[0.98]" data-t="visit.title">Vynohradna Street, Prymorske</h2>
@@ -177,7 +173,7 @@
             </dl>
             <div class="mt-10 flex flex-wrap gap-3">
               <a class="btn btn-gold" href="https://www.openstreetmap.org/search?query=Prymorske%20Odesa" target="_blank" rel="noopener" data-t="visit.route">Get directions</a>
-              <a class="btn btn-glass" href="mailto:hello@kamianaloza.example" data-t="visit.write">Write to us</a>
+              
             </div>
           </div>
         </div>
@@ -198,7 +194,7 @@
           </div>
         </div>
         <div class="mt-16 flex flex-col gap-3 border-t border-stone/10 pt-6 text-xs text-stone/50 md:flex-row md:items-center md:justify-between">
-          <p>© <span data-year>2026</span> Kamiana Loza. <span data-t="footer.demo">Demo website. Kamiana Loza is a fictional winery, photos from Unsplash. Drink responsibly, 18+.</span></p>
+          <p>© <span data-year>2026</span> Kamiana Loza. 18+ <a href="./credits.html" class="link" data-t="footer.photos">Photography</a></p>
           <p><span data-t="footer.by">Design and development:</span> <a class="link text-stone/80" href="https://andriiafanasiev.github.io/portfolio/" data-t="footer.name">Andrii Levchenko</a></p>
         </div>
       </div>

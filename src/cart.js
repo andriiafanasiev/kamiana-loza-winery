@@ -55,15 +55,16 @@ const DRAWER = () => `
     <ul data-cart-lines></ul>
     <form class="grid gap-3 py-6" hidden novalidate>
       <p class="font-display text-2xl">${L('Delivery', 'Доставка')}</p>
+      <p class="text-sm">${L('Use example details. No payment or dispatch.','Скористайтеся умовними даними. Без оплати та відправлення.')}</p>
       <label class="grid gap-1.5 text-sm">${L('Full name', "Ім'я та прізвище")}<input class="field" name="name" autocomplete="name" required /></label>
       <label class="grid gap-1.5 text-sm">${L('Phone', 'Телефон')}<input class="field" name="phone" type="tel" autocomplete="tel" placeholder="+380" required /></label>
       <label class="grid gap-1.5 text-sm">${L('City and Nova Poshta branch', 'Місто і відділення Нової пошти')}<input class="field" name="np" required /></label>
       <label class="flex items-start gap-3 text-sm"><input type="checkbox" required class="mt-1 size-4 accent-gold" />${L('I am 18 or older', 'Мені виповнилося 18 років')}</label>
-      <button class="btn btn-gold mt-2 justify-center">${L('Place order', 'Оформити замовлення')}</button>
+      <button class="btn btn-gold mt-2 justify-center">${L('Finish preview', 'Завершити перегляд')}</button>
     </form>
     <div data-cart-done hidden class="py-10">
       <p class="font-display text-3xl">${L('Thank you!', 'Дякуємо!')}</p>
-      <p class="mt-2 text-stone/70">${L('We will call to confirm and ship within a day. This is a demo, so nothing was charged.', 'Ми зателефонуємо, щоб підтвердити, і відправимо протягом дня. Це демо, оплати не було.')}</p>
+      <p class="mt-2 text-stone/70">${L('This preview is complete. Nothing was sent or charged.', 'Перегляд завершено. Дані не надіслано, оплати не було.')}</p>
     </div>
   </div>
   <div class="border-t border-stone/10 px-5 py-5">
@@ -106,7 +107,7 @@ export function initCartUI() {
           .map(
             ({ wine: w, qty }) => `
         <li class="flex gap-4 border-b border-stone/10 py-4">
-          <img src="${img(w.photo, 120, 160)}" alt="" class="h-16 w-12 shrink-0 rounded-lg object-cover" />
+          <img src="${img(w.photo, 120, 160)}" alt="" class="h-16 w-12 shrink-0 rounded-lg object-contain" />
           <div class="grow">
             <p class="font-display text-xl">${t(w.name)} ${w.year}</p>
             <p class="text-sm text-stone/60">${uah(w.price)}</p>
@@ -127,6 +128,8 @@ export function initCartUI() {
     freeBar.style.transform = `scaleX(${Math.min(1, total / FREE_DELIVERY)})`;
     freeText.textContent = left > 0 ? L(`${uah(left)} more for free delivery`, `До безкоштовної доставки ${uah(left)}`) : L('Free delivery by Nova Poshta', 'Доставка Новою поштою безкоштовна');
     checkout.disabled = lines.length === 0;
+    if (!lines.length) { form.hidden = true; checkout.hidden = false; }
+    else done.hidden = true;
   };
 
   list.addEventListener('click', (e) => {
@@ -160,6 +163,9 @@ export function initCartUI() {
     form.hidden = true;
     done.hidden = false;
     cart.clear();
+    list.innerHTML = "";
+    form.reset();
+    done.hidden = false;
   });
 
   document.addEventListener('cart:change', render);
